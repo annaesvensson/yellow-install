@@ -16,7 +16,7 @@ You are greeted with a hello, can create a [user account](https://github.com/ann
 
 ## How to skip the installation
 
-You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. This will install the most important things for a small website. You can install more extensions later.
+You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available.
 
 ## How to edit a website
 
@@ -37,12 +37,6 @@ Title: Home
 Skipping the installation at the command line:
 
 `php yellow.php skip installation`  
-
-Skipping the installation at the command line, different options:
-
-`php yellow.php skip installation small`  
-`php yellow.php skip installation medium`  
-`php yellow.php skip installation large`  
 
 ## Settings
 

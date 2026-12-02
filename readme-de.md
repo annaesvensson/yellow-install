@@ -6,23 +6,37 @@ Eine brandneue Webseite installieren. Entwickelt von Anna Svensson.
 
 ## Wie man eine Webseite installiert
 
-[Folge der Installationsanleitung](https://datenstrom.se/de/yellow/help/how-to-get-started). Du wirst mit einem Hallo begrüßt, kannst ein [Benutzerkonto](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) erstellen und deine [Sprache](https://github.com/annaesvensson/yellow-language/tree/main/readme-de.md) auswählen. Darüber hinaus kannst du auswählen welche Art von Webseite du machen möchtest. Die Option `Kleine Webseite` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `Kleines Wiki` installiert zusätzlich noch die [Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md). Die Option `Kleines Blog` installiert zusätzlich noch die [Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md). Du kannst später weitere Erweiterungen installieren.
+1. [ZIP-Datei herunterladen](https://github.com/annaesvensson/yellow/archive/refs/heads/main.zip).
+2. Entpacke die ZIP-Datei.
+3. Kopiere alles auf deinen Webserver.
+4. Öffne deine Webseite im Webbrowser, du wirst mit einem Hallo begrüßt.
+5. Folge den Anweisungen auf dem Bildschirm und klicke auf `Installieren`.
+
+Du wirst mit einem Hallo begrüßt, kannst ein [Benutzerkonto](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) erstellen und deine [Sprache](https://github.com/annaesvensson/yellow-language/tree/main/readme-de.md) auswählen. Darüber hinaus kannst du auswählen welche Art von Webseite du machen möchtest. Die Option `Kleine Webseite` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `Kleines Wiki` installiert zusätzlich noch die [Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md). Die Option `Kleines Blog` installiert zusätzlich noch die [Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md). Du kannst später weitere Erweiterungen installieren.
 
 ## Wie man die Installation überspringt
 
-Du kannst die Installation in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) überspringen. Das ist praktisch für Entwickler und Designer die Installationen ohne einen Webbrowser durchführen möchten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php skip installation` gefolgt von einer Option. Die Option `small` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `medium` installiert die [Hilfe-Erweiterung](https://github.com/annaesvensson/yellow-help/tree/main/readme-de.md) zusammen mit den empfohlenen Erweiterungen. Die Option `large` installiert alle [Erweiterungen auf der offiziellen Webseite](https://datenstrom.se/de/yellow/extensions/).
+Du kannst die Installation in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) überspringen. Das ist praktisch für Entwickler und Designer die Installationen ohne einen Webbrowser durchführen möchten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php skip installation`. Deine Webseite ist sofort erreichbar.
+
+## Wie man eine Webseite bearbeitet
+
+Falls du deine Webseite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeiten möchtest, kannst du das auf deiner Webseite machen unter `http://website/edit/`. Falls du deine Webseite auf deinem [Computer](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) bearbeiten möchtest, schau dir das `content`-Verzeichnis an. Probier es einfach mal aus. Öffne die Datei `content/1-home/page.md`. Ganz oben auf der Seite kannst du `Title` und andere [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. Hier ist ein Beispiel:
+
+```
+---
+Title: Startseite
+---
+[image photo.jpg Beispiel rounded]
+
+[edit - Du kannst diese Seite bearbeiten] oder einen Texteditor benutzen.  
+[Hilfe finden](https://mayberg.se/yellow).
+```
 
 ## Beispiele
 
 Installation in der Befehlszeile überspringen:
 
 `php yellow.php skip installation`  
-
-Installation in der Befehlszeile überspringen, verschiedene Optionen:
-
-`php yellow.php skip installation small`  
-`php yellow.php skip installation medium`  
-`php yellow.php skip installation large`  
 
 ## Einstellungen
 
@@ -50,6 +64,4 @@ Die folgenden Dateien werden bei der Installation geändert:
 
 ## Danksagung
 
-Diese Erweiterung verwendet [curl](https://github.com/curl/curl) von Daniel Stenberg. Danke für die nützliche Bibliothek.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
+Diese Erweiterung enthält Beiträge von David Fehrmann und Mark Seuffert. Danke für die gute Arbeit.
