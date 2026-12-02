@@ -6,7 +6,7 @@ Install a brand new website. Developed by Anna Svensson.
 
 ## How to get started
 
-1. [Download ZIP file](https://github.com/datenstrom/yellow/archive/refs/heads/main.zip).
+1. [Download ZIP file](https://github.com/annaesvensson/yellow/archive/refs/heads/main.zip).
 2. Unzip the ZIP file.
 3. Copy everything to your web server.
 4. Open your website in a web browser, you are greeted with a hello.
@@ -16,7 +16,7 @@ You are greeted with a hello, can create a [user account](https://github.com/ann
 
 ## How to skip the installation
 
-You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation` followed by an option. The `small` option installs the most important things for a small website. The `medium` option installs the [help extension](https://github.com/annaesvensson/yellow-help) together with recommended extensions. The `large` option installs all [extensions on the official website](https://datenstrom.se/yellow/extensions/).
+You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation` followed by an option. The `small` option installs the most important things for a small website. The `medium` option also installs the [help extension](https://github.com/annaesvensson/yellow-help) together with recommended extensions. The `large` option installs all maintained extensions.
 
 ## Examples
 
