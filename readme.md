@@ -16,7 +16,7 @@ You are greeted with a hello, can create a [user account](https://github.com/ann
 
 ## How to skip the installation
 
-You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation` followed by an option. The `small` option installs the most important things for a small website. The `medium` option also installs the [check extension](https://github.com/annaesvensson/yellow-check). The `large` option installs all maintained extensions.
+You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. This will install the most important things for a small website. You can install more extensions later.
 
 ## How to edit a website
 
@@ -70,4 +70,4 @@ The following files will be modified during the installation:
 
 ## Acknowledgements
 
-This extension uses [curl](https://github.com/curl/curl) by Daniel Stenberg. Thank you for the useful library.
+This extension includes contributions by David Fehrmann and Mark Seuffert. Thank you for the good work.
