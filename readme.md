@@ -18,6 +18,20 @@ You are greeted with a hello, can create a [user account](https://github.com/ann
 
 You can skip the installation at the [command line](https://github.com/annaesvensson/yellow-core). This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation` followed by an option. The `small` option installs the most important things for a small website. The `medium` option also installs the [help extension](https://github.com/annaesvensson/yellow-help) together with recommended extensions. The `large` option installs all maintained extensions.
 
+## How to edit web pages
+
+If you want to edit web pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit web pages on your computer, have a look inside your `content` folder. Give it a try. Open the file `content/1-home/page.md`. At the top of the page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. Here's an example:
+
+```
+---
+Title: Home
+---
+[image photo.jpg Example rounded]
+
+[edit - You can edit this page] or use a text editor. 
+[Get started](https://github.com/annaesvensson/yellow-install).
+```
+
 ## Examples
 
 Skipping the installation at the command line:
@@ -57,5 +71,3 @@ The following files will be modified during the installation:
 ## Acknowledgements
 
 This extension uses [curl](https://github.com/curl/curl) by Daniel Stenberg. Thank you for the useful library.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
