@@ -20,7 +20,7 @@ You can skip the installation at the [command line](https://github.com/annaesven
 
 ## How to edit a website
 
-If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try.  At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+You can edit your website in a web browser or text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## Examples
 
