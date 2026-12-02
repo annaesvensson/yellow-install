@@ -12,7 +12,7 @@ Install a brand new website. Developed by Anna Svensson.
 4. Open your website in a web browser, you are greeted with a hello.
 5. Follow the instructions on screen and click `Install`.
 
-You are greeted with a hello, can create a [user account](https://github.com/annaesvensson/yellow-edit) and select your [language](https://github.com/annaesvensson/yellow-language). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later.
+You are greeted with a hello, can create a [user account](https://github.com/annaesvensson/yellow-edit) and select your [language](https://github.com/annaesvensson/yellow-language). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
 ## How to skip the installation
 
@@ -20,17 +20,7 @@ You can skip the installation at the [command line](https://github.com/annaesven
 
 ## How to edit a website
 
-If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try. Open the file `content/1-home/page.md`. At the top of the page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. Here's an example:
-
-```
----
-Title: Home
----
-[image photo.jpg Example rounded]
-
-[edit - You can edit this page] or use a text editor. 
-[Get help](https://mayberg.se/yellow).
-```
+If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try.  At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## Examples
 
