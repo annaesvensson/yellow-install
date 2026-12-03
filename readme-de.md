@@ -14,6 +14,8 @@ Eine brandneue Webseite installieren. Entwickelt von Anna Svensson.
 
 Du wirst mit einem Hallo begrüßt, kannst ein [Benutzerkonto](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) erstellen und eine Sprache auswählen. Darüber hinaus kannst du auswählen welche Art von Webseite du machen möchtest. Die Option `Kleine Webseite` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `Kleines Wiki` installiert zusätzlich noch die [Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md). Die Option `Kleines Blog` installiert zusätzlich noch die [Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md). Du kannst später weitere Erweiterungen installieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
 
+Falls du Probleme bei der Installation hast, [siehe Fehlerbehebung](#fehlerbehebung).
+
 ## Wie man die Installation überspringt
 
 Du kannst die Installation in der Befehlszeile überspringen. Das ist praktisch für Entwickler und Designer die Installationen ohne einen Webbrowser durchführen möchten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php skip installation`. Deine Webseite ist sofort erreichbar. Falls du interessiert bist, es stehen verschiedene Entwicklungswerkzeuge in der Befehlszeile zur Verfügung. [Weitere Informationen zur Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt)
@@ -21,6 +23,68 @@ Du kannst die Installation in der Befehlszeile überspringen. Das ist praktisch 
 ## Wie man eine Webseite bearbeitet
 
 Du kannst deine Webseite im Webbrowser oder Texteditor bearbeiten. Mache was am besten in deinen Arbeitsablauf passt. Falls du deine Webseite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeiten möchtest, kannst du das auf deiner Webseite machen unter `http://website/edit/`. Falls du deine Webseite auf deinem [Computer](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) bearbeiten möchtest, schau dir das `content`-Verzeichnis an. Probier es einfach mal aus. Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
+
+## Fehlerbehebung
+
+<details>
+<summary>Yellow stopped with fatal error</summary><br />
+Die Software ist abgestürzt. Aktiviere den Debug-Modus um weitere Informationen zu erhalten. Sehr wahrscheinlich funktioniert eine Erweiterung nicht richtig oder ist nicht auf dem neusten Stand. Denke daran dass experimentelle Erweiterungen per Hand aktualisiert werden müssen. Sobald die entsprechende Erweiterung aktualisiert wurde, sollte das Problem behoben sein. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
+</details>
+
+<details>
+<summary>Yellow requires PHP 7.0 or higher</summary><br />
+Installiere die aktuelle PHP-Version auf deinem Webserver. Du benötigst `PHP 7.0` oder höher. Unter Linux benutzt man am besten die Paketverwaltung der Linux-Distribution, für Mac gibt es MAMP, für Windows gibt es XAMPP. Es wird empfohlen die neuste PHP-Version zu verwenden. Sobald die Webseite die notwendige PHP-Version findet, sollte das Problem behoben sein.
+</details>
+
+<details>
+<summary>Yellow requires PHP xxx extension</summary><br />
+Installiere die fehlende PHP-Erweiterung auf deinem Webserver. Du benötigst `curl gd mbstring zip`. Denke daran dass der Webserver und die Befehlszeile möglicherweise unterschiedliche PHP-Versionen verwenden. Es wird empfohlen die gleiche PHP-Version zu verwenden. Sobald die Webseite die notwendigen PHP-Erweiterungen findet, sollte das Problem behoben sein.
+</details>
+
+<details>
+<summary>Yellow requires complete installation</summary><br />
+Kopiere nochmal alle mitgelieferten Dateien ins Installations-Verzeichnis. Einschliesslich der `.htaccess`-Datei. Überprüfe ob deine FTP-Anwendung beim Hochladen eine Fehlermeldung anzeigt. Es passiert manchmal dass die Datenübertragung beim Hochladen unterbrochen wurde. Nachdem alle Dateien ins Installations-Verzeichnis kopiert wurden, sollte das Problem behoben sein.
+</details>
+
+<details>
+<summary>Yellow requires rewrite rules</summary><br />
+Überprüfe die Konfiguration deines Webservers. Der Webserver benötigt zusätzliche URL-Umschreibungsregeln, aber das hängt sehr stark vom verwendeten Webserver und dem Betriebssystem ab. Wende dich am besten an deinen Webhosting-Anbieter. Sobald der Webserver HTTP-Anfragen an die `yellow.php` weiterleitet, sollte das Problem behoben sein.
+</details>
+
+<details>
+<summary>Yellow requires write access</summary><br />
+Führe den Befehl `chmod -R a+rw *` im Installations-Verzeichnis aus. Du kannst auch deine FTP-Anwendung verwenden, um allen Dateien Schreibrechte zu geben. Es wird empfohlen allen Dateien und Verzeichnissen im Installations-Verzeichnis Schreibrechte zu geben. Sobald die Webseite ausreichende Schreibrechte im `system`-Verzeichnis hat, sollte das Problem behoben sein.
+</details>
+
+<details>
+<summary>Can't read file</summary><br />
+Die Datei kann nicht vom Dateisystem gelesen werden. Das passiert in der Regel wenn eine Datei beschädigt wurde, ein Dateiformat nicht erkannt wurde oder eine Versionsnummer inkompatibel ist. Manchmal wurde die Internetverbindung beim Aktualisieren unterbrochen. Wende dich an den Webmaster, falls du weiterhin Probleme mit dem Dateisystem hast.
+</details>
+
+<details>
+<summary>Can't write file</summary><br />
+Die Datei kann nicht ins Dateisystem geschrieben werden. Führe den Befehl `chmod -R a+rw *` im Installations-Verzeichnis aus. Du kannst auch deine FTP-Anwendung verwenden, um allen Dateien Schreibrechte zu geben. Manchmal ist eine Anwendung für Datei-Synchronisation nicht richtig konfiguriert. Wende dich an den Webmaster, falls du weiterhin Probleme mit dem Dateisystem hast.
+</details>
+
+<details>
+<summary>Can't upload file</summary><br />
+Die Datei kann nicht hochgeladen werden. Das passiert in der Regel wenn eine Datei zu gross ist, ein Dateiformat nicht unterstützt wird oder du nicht die notwendigen Benutzer-Zugriffsrechte besitzt. Die Fehlermeldung sagt dir den genauen Grund, warum die Datei nicht hochgeladen werden kann. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
+</details>
+
+<details>
+<summary>Can't download file</summary><br />
+Die Datei kann nicht heruntergeladen werden. Diese Fehlermeldung bedeutet in der Regel, dass keine Internetverbindung besteht oder dass ausgehende HTTP-Anfragen an bestimmte Webseiten blockiert werden. Manchmal reicht es schon aus es einfach später noch einmal zu versuchen. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
+</details>
+
+<details>
+<summary>Can't send email message</summary><br />
+Die E-Mail-Nachricht kann nicht versendet werden. Möglicherweise musst du die E-Mail-Adresse für ausgehende Nachrichten so konfigurieren, dass die E-Mail-Adresse deinen Domainnamen enthält. Manchmal funktioniert die voreingestellte E-Mail-Adresse nicht oder der Mailserver ist falsch konfiguriert. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
+</details>
+
+<details>
+<summary>Can't generate static page</summary><br />
+Die entsprechende Seite wird in einer statischen Webseite nicht unterstützt. Der statische Generator hat gewisse technische Beschränkungen, beispielsweise kann kein E-Mail-Kontaktformular generiert werden. Theoretisch könnte jede Seite als statische Seite generiert werden, jedoch wären dann zusätzliche Dienste erforderlich, um HTTP-Anfragen zu verarbeiten.
+</details>
 
 ## Beispiele
 

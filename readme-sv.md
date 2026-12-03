@@ -14,6 +14,8 @@ Installera en helt ny webbplats. Utvecklad av Anna Svensson.
 
 Du hälsas med ett hej, kan skapa ett [användarkonto](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och välja ett språk. Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
+Om du har problem med installationen, [se felsökning](#felsökning).
+
 ## Hur man hoppar över installationen
 
 Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster. Detta är praktiskt för utvecklare och formgivare som vill köra installationer utan en webbläsare. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php skip installation`. Din webbsida är omedelbart tillgänglig. Om du är intresserad, det finns olika utvecklingsverktyg tillgängliga i kommandoraden. [Läs mer om kommandoraden](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md#hur-man-använder-kommandoraden).
@@ -21,6 +23,68 @@ Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster
 ## Hur man redigerar en webbplats
 
 Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i `content` mappen. Prova gärna. Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
+
+## Felsökning
+
+<details>
+<summary>Yellow stopped with fatal error</summary><br />
+Programvaran har kraschat. Aktivera felsökningsläget för att få mer information. Troligtvis fungerar ett tillägg inte som det ska eller är inte uppdaterat. Tänk på att man måste uppdatera experimentella tillägg manuellt. Så snart det relevanta tillägget har uppdaterats bör problemet lösas. Kontakta webbmastern om detta felmeddelande visas hela tiden.
+</details>
+
+<details>
+<summary>Yellow requires PHP 7.0 or higher</summary><br />
+Installera den aktuella PHP-versionen på din webbserver. Du behöver `PHP 7.0` eller högre. På Linux är det bäst att använda pakethanteringen av Linux-distributionen, för Mac finns det MAMP, för Windows finns det XAMPP. Det rekommenderas att använda den senaste PHP-versionen. Så snart webbplatsen hittar den nödvändiga PHP-versionen bör problemet lösas.
+</details>
+
+<details>
+<summary>Yellow requires PHP xxx extension</summary><br />
+Installera saknade PHP-tillägget på din webbserver. Du behöver `curl gd mbstring zip`. Tänk på att webbservern och kommandoraden kan använda olika PHP-versioner. Det rekommenderas att använda samma PHP-versionen. Så snart webbplatsen hittar de nödvändiga PHP-tilläggen bör problemet lösas.
+</details>
+
+<details>
+<summary>Yellow requires complete installation</summary><br />
+Kopiera igen alla medföljande filer till installationsmappen. Inklusive filen `.htaccess`. Kontrollera om din FTP-applikation visar ett felmeddelande under uppladdningen. Ibland händer det att dataöverföringen avbröts under uppladdningen. Efter att alla filer har kopierats till installationsmappen bör problemet lösas.
+</details>
+
+<details>
+<summary>Yellow requires rewrite rules</summary><br />
+Kontrollera konfigurationen av din webbserver. Webbservern kräver ytterligare regler för omskrivning av URL-adresser, men det beror mycket på vilken webbserver och vilket operativsystem du använder. Det är bäst att kontakta din webbhotell för hjälp. Så snart webbservern vidarebefordrar HTTP-förfrågningar till `yellow.php` bör problemet lösas.
+</details>
+
+<details>
+<summary>Yellow requires write access</summary><br />
+Kör kommandot `chmod -R a+rw *` i installationsmappen. Du kan också använda din FTP-applikation för att ge skrivbehörighet till alla filer. Det rekommenderas att ge skrivbehörighet till alla filer och mappar i installationsmappen. Så snart webbplatsen har tillräcklig skrivåtkomst i `system`-mappen bör problemet lösas.
+</details>
+
+<details>
+<summary>Can't read file</summary><br />
+Filen kan inte läsas från filsystemet. Detta händer vanligtvis när en fil har blivit korrupt, ett filformat inte har identifierats eller ett versionsnummer är inkompatibelt. Ibland blev internetanslutningen avbruten under aktualisieringen. Kontakta webbmastern om du fortfarande har problem med filsystemet.
+</details>
+
+<details>
+<summary>Can't write file</summary><br />
+Filen kan inte skrivas till filsystemet. Kör kommandot `chmod -R a+rw *` i installationsmappen. Du kan också använda din FTP-applikation för att ge skrivbehörighet till alla filer. Ibland är en applikation för filsynkronisering felaktigt konfigurerat. Kontakta webbmastern om du fortfarande har problem med filsystemet.
+</details>
+
+<details>
+<summary>Can't upload file</summary><br />
+Filen kan inte laddas upp. Detta händer vanligtvis när en fil är för stor, ett filformat inte stöds eller du inte har nödvändiga användarrättigheter. Felmeddelandet berättar exakt varför filen inte kan laddas upp. Kontakta webbmastern om detta felmeddelande visas hela tiden.
+</details>
+
+<details>
+<summary>Can't download file</summary><br />
+Filen kan inte laddas ner. Det här felmeddelandet betyder vanligtvis att det inte finns någon internetanslutning eller att utgående HTTP-förfrågningar till vissa webbplatser blockeras. Ibland räcker det med att helt enkelt försöka det igen senare. Kontakta webbmastern om detta felmeddelande visas hela tiden.
+</details>
+
+<details>
+<summary>Can't send email message</summary><br />
+E-postmeddelandet kan inte skickas. Du kan behöva konfigurera e-postadressen för utgående meddelanden så att e-postadressen innehåller ditt domännamn. Ibland fungerar inte standard-e-postadressen eller så är e-postservern felkonfigurerad. Kontakta webbmastern om detta felmeddelande visas hela tiden.
+</details>
+
+<details>
+<summary>Can't generate static page</summary><br />
+Den motsvarande sidan stöds inte i en statisk webbplats. Det finns vissa tekniska begränsningar för vad den statiska generatorn kan göra, till exempel kan den statiska generatorn inte generera ett e-postkontaktformulär. Teoretiskt sett kan vilken sida som helst genereras som en statisk sida, men då behöver man ytterligare tjänster för att hantera HTTP-förfrågningar.
+</details>
 
 ## Exempel
 

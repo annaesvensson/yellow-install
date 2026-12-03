@@ -14,6 +14,8 @@ Install a brand new website. Developed by Anna Svensson.
 
 You are greeted with a hello, can create a [user account](https://github.com/annaesvensson/yellow-edit) and select a language. You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
+If you have problems with the installation, [see troubleshooting](#troubleshooting).
+
 ## How to skip the installation
 
 You can skip the installation at the command line. This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available. If you're interested, various development tools are available in the command line. [Learn more about the command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line).
@@ -21,6 +23,68 @@ You can skip the installation at the command line. This is convenient for develo
 ## How to edit a website
 
 You can edit your website in a web browser or text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+
+## Troubleshooting
+
+<details>
+<summary>Yellow stopped with fatal error</summary><br />
+The software has crashed. Activate the debug mode for more information. Very likely an extension is not working properly or is not up to date. Keep in mind that you have to update experimental extensions manually. As soon as the relevant extension has been updated, the problem should be resolved. Contact the webmaster if this error message is displayed continuously.
+</details>
+
+<details>
+<summary>Yellow requires PHP 7.0 or higher</summary><br />
+Install the current PHP version on your web server. You need `PHP 7.0` or higher. On Linux it's best to use the package management of your Linux distribution, for Mac there is MAMP, for Windows there is XAMPP. It's recommended to use the latest PHP version. As soon as the website finds the required PHP version, the problem should be resolved.
+</details>
+
+<details>
+<summary>Yellow requires PHP xxx extension</summary><br />
+Install the missing PHP extension on your web server. You need `curl gd mbstring zip`. Please keep in mind that the web server and the command line may use different PHP versions. It's recommended to use the same PHP version. As soon as the website finds the required PHP extensions, the problem should be resolved.
+</details>
+
+<details>
+<summary>Yellow requires complete installation</summary><br />
+Copy again all of the supplied files into the installation folder. Including the `.htaccess` file. Check if your FTP application shows an error message during upload. It sometimes happens that the data transfer was interrupted during upload. After all files have been copied into the installation folder, the problem should be resolved.
+</details>
+
+<details>
+<summary>Yellow requires rewrite rules</summary><br />
+Check the configuration of your web server. The web server requires additional URL rewrite rules, but this depends very much on the web server and operating system you use. It's best to contact your web hosting provider. As soon as the web server forwards HTTP requests to the `yellow.php`, the problem should be resolved.
+</details>
+
+<details>
+<summary>Yellow requires write access</summary><br />
+Execute the command `chmod -R a+rw *` in the installation folder. You can also use your FTP application to give write permissions to all files. It's recommended to give write permissions to all files and folders in the installation folder. As soon as the website has sufficient write access in the `system` folder, the problem should be resolved.
+</details>
+
+<details>
+<summary>Can't read file</summary><br />
+The file cannot be read from the file system. This usually happens when a file has been corrupted, a file format has not been detected, or a version number is incompatible. Sometimes the internet connection has been interrupted during update. Contact the webmaster if you keep having problems with the file system.
+</details>
+
+<details>
+<summary>Can't write file</summary><br />
+The file can not be written to the file system. Execute the command `chmod -R a+rw *` in the installation folder. You can also use your FTP application to give write permissions to all files. Sometimes a file syncing application is miss-configured. Contact the webmaster if you keep having problems with the file system.
+</details>
+
+<details>
+<summary>Can't upload file</summary><br />
+The file can not be uploaded. This usually happens when a file is too big, a file format is not supported or you don't have the necessary user access rights. The error message tells you the exact reason why the file can not be uploaded. Contact the webmaster if this error message is displayed continuously.
+</details>
+
+<details>
+<summary>Can't download file</summary><br />
+The file can not be downloaded. This error message usually means that there is no internet connection or that outgoing HTTP requests to certain websites are being blocked. Sometimes it is enough to simply try again later. Contact the webmaster if this error message is displayed continuously.
+</details>
+
+<details>
+<summary>Can't send email message</summary><br />
+The email message can not be sent. You may have to configure the email address for outgoing messages, so that the email address contains your domain name. Sometimes the default email address doesn't work or the mail server is miss-configured. Contact the webmaster if this error message is displayed continuously.
+</details>
+
+<details>
+<summary>Can't generate static page</summary><br />
+The page in question is not supported in a static website. There are some technical limitations to what the static generator can do, for example the static generator can't generate an email contact form. Any page could theoretically be generated as a static page, but then you would need additional services to handle HTTP requests.
+</details>
 
 ## Examples
 
