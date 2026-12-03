@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.5";
+    const VERSION = "1.0.6";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -74,7 +74,7 @@ class YellowInstall {
             list($installation, $option) = $this->yellow->toolbox->getTextArguments($text);
             if (is_string_empty($command)) {
                 $statusCode = 200;
-                echo "Yellow is for people who make small websites. https://mayberg.se/yellow\n";
+                echo "Yellow is for people who make small websites. https://github.com/annaesvensson/yellow\n";
                 echo "Syntax: php yellow.php\n";
                 echo "        php yellow.php about [extension]\n";
                 echo "        php yellow.php serve [url]\n";
