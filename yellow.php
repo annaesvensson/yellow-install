@@ -1,5 +1,5 @@
 <?php
-// Datenstrom Yellow, https://datenstrom.se/yellow/
+// Yellow, https://github.com/annaesvensson/yellow
 
 require("system/workers/core.php");
 

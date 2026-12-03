@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.4";
+    const VERSION = "1.0.5";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -74,7 +74,7 @@ class YellowInstall {
             list($installation, $option) = $this->yellow->toolbox->getTextArguments($text);
             if (is_string_empty($command)) {
                 $statusCode = 200;
-                echo "Datenstrom Yellow is for people who make small websites. https://datenstrom.se/yellow/\n";
+                echo "Yellow is for people who make small websites. https://mayberg.se/yellow\n";
                 echo "Syntax: php yellow.php\n";
                 echo "        php yellow.php about [extension]\n";
                 echo "        php yellow.php serve [url]\n";
@@ -115,7 +115,7 @@ class YellowInstall {
         $fileName = $this->yellow->system->get("coreExtensionDirectory").$this->yellow->system->get("coreWebsiteFile");
         if (!is_file($fileName) && $this->yellow->system->get("coreWebsiteFile")!="none") {
             list($name, $version, $os) = $this->yellow->toolbox->detectServerInformation();
-            $product = "Datenstrom Yellow ".YellowCore::RELEASE;
+            $product = "Yellow ".YellowCore::RELEASE;
             $this->yellow->toolbox->log("info", "Install $product, PHP ".PHP_VERSION.", $name $version, $os");
             foreach ($this->yellow->extension->data as $key=>$value) {
                 if ($key=="install") continue;
@@ -319,9 +319,9 @@ class YellowInstall {
             list($name, $version, $os) = $this->yellow->toolbox->detectServerInformation();
             echo "YellowInstall::checkServerRequirements for $name $version, $os<br />\n";
         }
-        if (!$this->checkServerComplete()) $this->yellow->exitFatalError("Datenstrom Yellow requires complete installation!");
-        if (!$this->checkServerWrite()) $this->yellow->exitFatalError("Datenstrom Yellow requires write access!");
-        if (!$this->checkServerRewrite()) $this->yellow->exitFatalError("Datenstrom Yellow requires rewrite rules!");
+        if (!$this->checkServerComplete()) $this->yellow->exitFatalError("Yellow requires complete installation!");
+        if (!$this->checkServerWrite()) $this->yellow->exitFatalError("Yellow requires write access!");
+        if (!$this->checkServerRewrite()) $this->yellow->exitFatalError("Yellow requires rewrite rules!");
     }
     
     // Check command line requirements
@@ -330,8 +330,8 @@ class YellowInstall {
             list($name, $version, $os) = $this->yellow->toolbox->detectServerInformation();
             echo "YellowInstall::checkCommandRequirements for $name $version, $os<br />\n";
         }
-        if (!$this->checkServerComplete()) $this->yellow->exitFatalError("Datenstrom Yellow requires complete installation!");
-        if (!$this->checkServerWrite()) $this->yellow->exitFatalError("Datenstrom Yellow requires write access!");
+        if (!$this->checkServerComplete()) $this->yellow->exitFatalError("Yellow requires complete installation!");
+        if (!$this->checkServerWrite()) $this->yellow->exitFatalError("Yellow requires write access!");
     }
     
     // Check web server complete installation
@@ -517,7 +517,7 @@ class YellowInstall {
             if ($key=="password" || $key=="status") continue;
             $settings[$key] = trim($value);
         }
-        if ($this->yellow->system->get("sitename")=="Datenstrom Yellow") $settings["sitename"] = $this->yellow->toolbox->detectServerSitename();
+        if ($this->yellow->system->get("sitename")=="Yellow") $settings["sitename"] = $this->yellow->toolbox->detectServerSitename();
         if ($this->yellow->system->get("email")=="webmaster" && !isset($settings["email"])) $settings["email"] = $this->getEmailWithDomain("webmaster");
         if ($this->yellow->system->get("from")=="noreply" && !isset($settings["from"])) $settings["from"] = $this->getEmailWithDomain("noreply");
         if ($this->yellow->system->get("generateStaticUrl")=="auto" && getenv("URL")!==false) $settings["generateStaticUrl"] = getenv("URL");

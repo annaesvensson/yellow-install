@@ -1,4 +1,4 @@
-# Install 1.0.4
+# Install 1.0.5
 
 Installera en helt ny webbplats. Utvecklad av Anna Svensson.
 

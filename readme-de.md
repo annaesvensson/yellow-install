@@ -1,4 +1,4 @@
-# Install 1.0.4
+# Install 1.0.5
 
 Eine brandneue Webseite installieren. Entwickelt von Anna Svensson.
 
