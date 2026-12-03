@@ -1,4 +1,4 @@
-# Install 1.0.6
+# Install 1.0.7
 
 Install a brand new website. Developed by Anna Svensson.
 
@@ -12,7 +12,7 @@ Install a brand new website. Developed by Anna Svensson.
 4. Open your website in a web browser, you are greeted with a hello.
 5. Follow the instructions on screen and click `Install`.
 
-You are greeted with a hello, can create a [user account](https://github.com/annaesvensson/yellow-edit) and select a language. You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
+You are greeted with a hello, can create a user account and select a language. You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
 If you have problems with the installation, [see troubleshooting](#troubleshooting).
 
@@ -105,7 +105,6 @@ The following system settings will be modified during the installation:
 The following files will be modified during the installation:
 
 `content/1-home/page.md` = content file for home page  
-`content/9-about/page.md` = content file for information page  
 `content/shared/page-new-default.md` = content file for new page  
 `content/shared/page-new-wiki.md` = content file for new wiki page, [if wiki was selected](https://github.com/annaesvensson/yellow-wiki)  
 `content/shared/page-new-blog.md` = content file for new blog page, [if blog was selected](https://github.com/annaesvensson/yellow-blog)  

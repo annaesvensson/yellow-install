@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.6";
+    const VERSION = "1.0.7";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -34,7 +34,7 @@ class YellowInstall {
                 $extension = $this->yellow->lookup->normaliseInput($this->yellow->page->getRequest("extension"));
                 $status = $this->yellow->lookup->normaliseInput($this->yellow->page->getRequest("status"));
                 $statusCode = $this->updateLog();
-                $statusCode = max($statusCode, $this->updateLanguages("small"));
+                $statusCode = max($statusCode, $this->updateLanguages());
                 $errorMessage = $this->yellow->page->errorMessage;
                 $this->yellow->content->pages["root/"] = array();
                 $this->yellow->page = new YellowPage($this->yellow);
@@ -42,11 +42,10 @@ class YellowInstall {
                 $this->yellow->page->parseMeta($this->getRawDataInstall(), $statusCode, $errorMessage);
                 $this->yellow->page->parseContent();
                 $this->yellow->page->parsePage();
-                if ($status=="install") $status = $this->updateExtensions("small", $extension)==200 ? "ok" : "error";
+                if ($status=="install") $status = $this->updateExtensions($extension)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateUser($email, $password, $author, $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateAuthentication($scheme, $address, $base, $email)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent($language, "installHome", "/")==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "installAbout", "/about/")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent($language, "installDefault", "/shared/page-new-default")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent($language, "installWiki", "/shared/page-new-wiki")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent($language, "installBlog", "/shared/page-new-blog")==200 ? "ok" : "error";
@@ -71,20 +70,19 @@ class YellowInstall {
         $statusCode = 0;
         if ($this->yellow->system->get("updateInstalledRelease")=="none") {
             $this->checkCommandRequirements();
-            list($installation, $option) = $this->yellow->toolbox->getTextArguments($text);
+            list($installation) = $this->yellow->toolbox->getTextArguments($text);
             if (is_string_empty($command)) {
                 $statusCode = 200;
                 echo "Yellow is for people who make small websites. https://github.com/annaesvensson/yellow\n";
                 echo "Syntax: php yellow.php\n";
                 echo "        php yellow.php about [extension]\n";
                 echo "        php yellow.php serve [url]\n";
-                echo "        php yellow.php skip installation [option]\n";
+                echo "        php yellow.php skip installation\n";
             } elseif ($command=="about" || $command=="serve") {
                 $statusCode = 0;
             } elseif ($command=="skip" && $installation=="installation") {
                 $statusCode = $this->updateLog();
-                if ($statusCode==200) $statusCode = $this->updateLanguages($option);
-                if ($statusCode==200) $statusCode = $this->updateExtensions($option, "");
+                if ($statusCode==200) $statusCode = $this->updateLanguages();
                 if ($statusCode==200) $statusCode = $this->updateSettings(true);
                 if ($statusCode==200) $statusCode = $this->removeInstall();
                 if ($statusCode>=400) {
@@ -130,7 +128,7 @@ class YellowInstall {
     }
     
     // Update languages
-    public function updateLanguages($option) {
+    public function updateLanguages() {
         $statusCode = 200;
         $path = $this->yellow->system->get("coreWorkerDirectory")."install-language.bin";
         $zip = new ZipArchive();
@@ -138,7 +136,7 @@ class YellowInstall {
             $pathBase = "";
             if (preg_match("#^(.*\/).*?$#", $zip->getNameIndex(0), $matches)) $pathBase = $matches[1];
             $fileData = $zip->getFromName($pathBase.$this->yellow->system->get("updateExtensionFile"));
-            foreach ($this->getLanguageExtensionsRequired($fileData, $option) as $extension) {
+            foreach ($this->getLanguageExtensionsRequired($fileData) as $extension) {
                 $fileDataPhp = $zip->getFromName($pathBase."translations/$extension/$extension.php");
                 $fileDataIni = $zip->getFromName($pathBase."translations/$extension/extension.ini");
                 $statusCode = max($statusCode, $this->updateLanguageArchive($fileDataPhp, $fileDataIni, $pathBase, "install"));
@@ -173,28 +171,9 @@ class YellowInstall {
     }
     
     // Update extensions
-    public function updateExtensions($option, $extension) {
+    public function updateExtensions($extension) {
         $statusCode = 200;
         if ($this->yellow->extension->isExisting("update")) {
-            if (!is_string_empty($option)) {
-                if ($option=="medium" || $option=="large") {
-                    $fileNameMaintained = $this->yellow->system->get("coreExtensionDirectory").$this->yellow->system->get("updateMaintainedFile");
-                    $fileData = $this->yellow->toolbox->readFile($fileNameMaintained);
-                    $settings = $this->yellow->toolbox->getTextSettings($fileData, "extension");
-                    $extensions = $this->getInstallExtensionsRequired($settings, $option);
-                    $statusCode = $this->downloadExtensionsRequired($settings, $extensions);
-                    $path = $this->yellow->system->get("coreWorkerDirectory");
-                    foreach ($this->yellow->toolbox->getDirectoryEntries($path, "/^install-.*\.bin$/", true, false) as $entry) {
-                        if (basename($entry)=="install-language.bin") continue;
-                        if (preg_match("/^install-(.*?)\.bin/", basename($entry), $matches) && !in_array($matches[1], $extensions)) continue;
-                        $statusCode = max($statusCode, $this->yellow->extension->get("update")->updateExtensionArchive($entry, "install"));
-                    }
-                }
-                if (!($option=="small" || $option=="medium" || $option=="large")) {
-                    $statusCode = 500;
-                    $this->yellow->page->error($statusCode, "Option '$option' not supported!");
-                }
-            }
             if (!is_string_empty($extension)) {
                 $path = $this->yellow->system->get("coreWorkerDirectory")."install-".$extension.".bin";
                 if (is_file($path)) {
@@ -400,65 +379,8 @@ class YellowInstall {
         return $rewrite;
     }
     
-    // Download required extension files
-    public function downloadExtensionsRequired($settings, $extensions) {
-        $statusCode = 200;
-        if ($this->yellow->extension->isExisting("update")) {
-            $path = $this->yellow->system->get("coreWorkerDirectory");
-            $extensionsNow = 0;
-            $extensionsTotal = count($extensions);
-            $curlHandle = curl_init();
-            foreach ($extensions as $extension) {
-                echo "\rDownloading extensions files ".$this->getProgressPercent(++$extensionsNow, $extensionsTotal, 5, 95)."%... ";
-                $fileName = $path."install-".$this->yellow->lookup->normaliseName($extension, true, false, true).".bin";
-                if (is_file($fileName)) continue;
-                $url = $settings[$extension]->get("downloadUrl");
-                curl_setopt($curlHandle, CURLOPT_URL, $this->yellow->extension->get("update")->getExtensionDownloadUrl($url));
-                curl_setopt($curlHandle, CURLOPT_USERAGENT, "Mozilla/5.0 (compatible; YellowInstall/".YellowInstall::VERSION).")";
-                curl_setopt($curlHandle, CURLOPT_RETURNTRANSFER, 1);
-                curl_setopt($curlHandle, CURLOPT_CONNECTTIMEOUT, 30);
-                $fileData = curl_exec($curlHandle);
-                $statusCode = curl_getinfo($curlHandle, CURLINFO_HTTP_CODE);
-                $redirectUrl = ($statusCode>=300 && $statusCode<=399) ? curl_getinfo($curlHandle, CURLINFO_REDIRECT_URL) : "";
-                if ($statusCode!=200) {
-                    $statusCode = 500;
-                    $this->yellow->page->error($statusCode, "Can't download file '$url'!");
-                }
-                if ($statusCode==200 && !$this->yellow->toolbox->writeFile($fileName, $fileData)) {
-                    $statusCode = 500;
-                    $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");
-                }
-                if ($this->yellow->system->get("coreDebugMode")>=2 && !is_string_empty($redirectUrl)) {
-                    echo "YellowInstall::downloadExtensionsRequired redirected to url:$redirectUrl<br />\n";
-                }
-                if ($this->yellow->system->get("coreDebugMode")>=2) {
-                    echo "YellowInstall::downloadExtensionsRequired status:$statusCode url:$url<br />\n";
-                }
-                if ($statusCode!=200) break;
-            }
-            if (PHP_VERSION_ID<80000) curl_close($curlHandle);
-            echo "\rDownloading extensions files 100%... done\n";
-        }
-        return $statusCode;
-    }
-    
-    // Return install extensions required
-    public function getInstallExtensionsRequired($settings, $option) {
-        $extensions = array();
-        if ($option=="medium") {
-            $text = "help highlight search toc";
-            $extensions = array_unique(array_filter($this->yellow->toolbox->getTextArguments($text), "strlen"));
-        } elseif ($option=="large") {
-            foreach ($settings as $key=>$value) {
-                if (preg_match("/language/i", $value->get("tag"))) continue;
-                array_push($extensions, strtoloweru($key));
-            }
-        }
-        return $extensions;
-    }
-    
     // Return language extensions required
-    public function getLanguageExtensionsRequired($fileData, $option) {
+    public function getLanguageExtensionsRequired($fileData) {
         $extensions = array();
         $languages = array();
         foreach ($this->yellow->toolbox->getTextLines($fileData) as $line) {
@@ -475,16 +397,10 @@ class YellowInstall {
                 }
             }
         }
-        if ($option=="large") {
-            foreach ($languages as $language=>$extension) {
-                array_push($extensions, $extension);
-            }
-        } else {
-            foreach ($this->getSystemLanguages("en, de, sv") as $language) {
-                if (isset($languages[$language])) array_push($extensions, $languages[$language]);
-            }
-            $extensions = array_slice($extensions, 0, 3);
+        foreach ($this->getSystemLanguages("en, de, sv") as $language) {
+            if (isset($languages[$language])) array_push($extensions, $languages[$language]);
         }
+        $extensions = array_slice($extensions, 0, 3);
         return $extensions;
     }
     

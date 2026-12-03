@@ -1,4 +1,4 @@
-# Install 1.0.6
+# Install 1.0.7
 
 Installera en helt ny webbplats. Utvecklad av Anna Svensson.
 
@@ -12,7 +12,7 @@ Installera en helt ny webbplats. Utvecklad av Anna Svensson.
 4. Öppna din webbplats i en webbläsare, du hälsas med ett hej.
 5. Följ instruktionerna på skärmen och klicka på `Installera`.
 
-Du hälsas med ett hej, kan skapa ett [användarkonto](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) och välja ett språk. Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
+Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
 Om du har problem med installationen, [se felsökning](#felsökning).
 
@@ -105,7 +105,6 @@ Följande systeminställningar kommer att ändras under installationen:
 Följande filer kommer att ändras under installationen:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
-`content/9-about/page.md` = innehållsfil för informationssidan  
 `content/shared/page-new-default.md` = innehållsfil för ny sida  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [om wiki valdes](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [om blogg valdes](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
