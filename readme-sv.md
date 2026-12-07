@@ -1,6 +1,6 @@
 # Install 1.0.7
 
-Installera en helt ny webbplats. Utvecklad av Anna Svensson.
+Installera en helt ny webbplats. Installationsprogram för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

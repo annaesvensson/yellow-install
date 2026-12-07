@@ -1,6 +1,6 @@
 # Install 1.0.7
 
-Eine brandneue Webseite installieren. Entwickelt von Anna Svensson.
+Eine brandneue Webseite installieren. Installationsprogramm für Yellow-CMS. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

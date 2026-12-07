@@ -1,6 +1,6 @@
 # Install 1.0.7
 
-Install a brand new website. Developed by Anna Svensson.
+Install a brand new website. Installer for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
