@@ -1,6 +1,6 @@
 # Install 1.0.7
 
-Eine brandneue Webseite installieren. Installationsprogramm für Yellow-CMS. Entwickelt von Anna Svensson.
+Eine brandneue Webseite installieren. Installationsprogramm für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -94,6 +94,13 @@ Installation in der Befehlszeile überspringen:
 
 ## Einstellungen
 
+Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
+
+`system/extensions/yellow-system.ini` = Datei mit Systemeinstellungen  
+`system/extensions/yellow-language.ini` = Datei mit Spracheinstellungen  
+`system/extensions/yellow-user.ini` = Datei mit Benutzereinstellungen  
+`system/extensions/yellow-website.log` = Logdatei der Webseite  
+
 Die folgenden Systemeinstellungen werden bei der Installation geändert:
 
 `Sitename` = Name der Webseite  
@@ -102,18 +109,13 @@ Die folgenden Systemeinstellungen werden bei der Installation geändert:
 `From` = E-Mail für ausgehende Nachrichten  
 `Language` = Standard-Sprache, z.B. `de`  
 
-Die folgenden Dateien werden bei der Installation geändert:
+Die folgenden Inhaltsdateien werden bei der Installation geändert:
 
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
 `content/shared/page-new-default.md` = Inhaltsdatei für neue Seite  
 `content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite, [falls Wiki ausgewählt wurde](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md)  
 `content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite, [falls Blog ausgewählt wurde](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md)  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
-`system/extensions/yellow-system.ini` = Datei mit Systemeinstellungen  
-`system/extensions/yellow-language.ini` = Datei mit Spracheinstellungen  
-`system/extensions/yellow-update-installed.ini` = Datei mit Aktualisierungseinstellungen für installierte Erweiterungen  
-`system/extensions/yellow-user.ini` = Datei mit Benutzereinstellungen  
-`system/extensions/yellow-website.log` = Logdatei der Webseite  
 
 ## Danksagung
 

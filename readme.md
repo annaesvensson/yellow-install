@@ -94,6 +94,13 @@ Skipping the installation at the command line:
 
 ## Settings
 
+The following files are important for the functionality of the website:
+
+`system/extensions/yellow-system.ini` = file with system settings  
+`system/extensions/yellow-language.ini` = file with language settings  
+`system/extensions/yellow-user.ini` = file with user settings  
+`system/extensions/yellow-website.log` = log file of the website 
+
 The following system settings will be modified during the installation:
 
 `Sitename` = name of the website  
@@ -102,18 +109,13 @@ The following system settings will be modified during the installation:
 `From` = email for outgoing messages  
 `Language` = default language, e.g. `en`  
 
-The following files will be modified during the installation:
+The following content files will be modified during the installation:
 
 `content/1-home/page.md` = content file for home page  
 `content/shared/page-new-default.md` = content file for new page  
 `content/shared/page-new-wiki.md` = content file for new wiki page, [if wiki was selected](https://github.com/annaesvensson/yellow-wiki)  
 `content/shared/page-new-blog.md` = content file for new blog page, [if blog was selected](https://github.com/annaesvensson/yellow-blog)  
 `content/shared/page-error-404.md` = content file for error page  
-`system/extensions/yellow-system.ini` = file with system settings  
-`system/extensions/yellow-language.ini` = file with language settings  
-`system/extensions/yellow-update-installed.ini` = file with update settings for installed extensions  
-`system/extensions/yellow-user.ini` = file with user settings  
-`system/extensions/yellow-website.log` = log file of the website  
 
 ## Acknowledgements
 

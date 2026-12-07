@@ -94,6 +94,13 @@ Hoppa över installationen på kommandoraden:
 
 ## Inställningar
 
+Följande filer är viktiga för webbplatsens funktion:
+
+`system/extensions/yellow-system.ini` = fil med systeminställningar  
+`system/extensions/yellow-language.ini` = fil med språkinställningar  
+`system/extensions/yellow-user.ini` = fil med användarinställningar  
+`system/extensions/yellow-website.log` = webbplatsens loggfil  
+
 Följande systeminställningar kommer att ändras under installationen:
 
 `Sitename` = webbplatsens namn  
@@ -102,18 +109,13 @@ Följande systeminställningar kommer att ändras under installationen:
 `From` = email för utgående meddelanden  
 `Language` = standardspråk, t.ex. `sv`  
 
-Följande filer kommer att ändras under installationen:
+Följande innehållsfiler kommer att ändras under installationen:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-new-default.md` = innehållsfil för ny sida  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [om wiki valdes](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [om blogg valdes](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
-`system/extensions/yellow-system.ini` = fil med systeminställningar  
-`system/extensions/yellow-language.ini` = fil med språkinställningar  
-`system/extensions/yellow-update-installed.ini` = fil med uppdateringsinställningar för installerade tillägg  
-`system/extensions/yellow-user.ini` = fil med användarinställningar  
-`system/extensions/yellow-website.log` = webbplatsens loggfil  
 
 ## Tack
 
