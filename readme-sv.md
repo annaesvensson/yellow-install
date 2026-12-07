@@ -18,7 +18,7 @@ Om du har problem med installationen, [se felsökning](#felsökning).
 
 ## Hur man hoppar över installationen
 
-Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster. Detta är praktiskt för utvecklare och formgivare som vill köra installationer utan en webbläsare. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php skip installation`. Din webbsida är omedelbart tillgänglig. Om du är intresserad, det finns olika utvecklingsverktyg tillgängliga i kommandoraden. [Läs mer om kommandoraden](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md#hur-man-använder-kommandoraden).
+Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster. Detta är praktiskt för utvecklare och formgivare som vill köra installationer utan en webbläsare. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php skip installation`. Din webbsida är omedelbart tillgänglig. Om du är intresserad, det finns olika utvecklingsverktyg tillgängliga i kommandoraden. [Läs mer om kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-använder-kommandoraden).
 
 ## Hur man redigerar en webbplats
 
