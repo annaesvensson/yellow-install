@@ -12,7 +12,7 @@ Installera en helt ny webbplats. Installationsprogram för Yellow. Utvecklad av 
 4. Öppna din webbplats i en webbläsare, du hälsas med ett hej.
 5. Följ instruktionerna på skärmen och klicka på `Installera`.
 
-Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogramet erbjuder dig [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
+Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogrammet erbjuder [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
 Om du har problem med installationen, [se felsökning](#felsökning).
 
@@ -94,14 +94,7 @@ Hoppa över installationen på kommandoraden:
 
 ## Inställningar
 
-Följande filer är viktiga för webbplatsens funktion:
-
-`system/extensions/yellow-system.ini` = fil med systeminställningar  
-`system/extensions/yellow-language.ini` = fil med språkinställningar  
-`system/extensions/yellow-user.ini` = fil med användarinställningar  
-`system/extensions/yellow-website.log` = webbplatsens loggfil  
-
-Följande systeminställningar kommer att ändras under installationen:
+Följande inställningar kan konfigureras i filen `system/extensions/yellow-system.ini`:
 
 `Sitename` = webbplatsens namn  
 `Author` = webmasterns namn  
@@ -112,10 +105,22 @@ Följande systeminställningar kommer att ändras under installationen:
 Följande innehållsfiler kommer att ändras under installationen:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
-`content/shared/page-new-default.md` = innehållsfil för ny sida  
-`content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [om wiki valdes](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
-`content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [om blogg valdes](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
+`content/shared/page-new-default.md` = innehållsfil för ny sida, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
+`content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [kräver wiki-tillägg](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
+`content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [kräver blogg-tillägg](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
+
+Följande filer är viktiga för webbplatsens funktion:
+
+`system/extensions/yellow-system.ini` = fil med systeminställningar  
+`system/extensions/yellow-language.ini` = fil med språkinställningar  
+`system/extensions/yellow-user.ini` = fil med användarinställningar  
+`system/extensions/yellow-website.log` = webbplatsens loggfil  
+
+Följande filer är del av uppdateringsmekanismen:
+
+`system/extensions/yellow-update-installed.ini` = fil med uppdateringsinställningar för installerade tillägg  
+`system/extensions/yellow-update-maintained.ini` = fil med uppdateringsinställningar för underhållna tillägg  
 
 ## Tack
 

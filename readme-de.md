@@ -12,7 +12,7 @@ Eine brandneue Webseite installieren. Installationsprogramm für Yellow. Entwick
 4. Öffne deine Webseite im Webbrowser, du wirst mit einem Hallo begrüßt.
 5. Folge den Anweisungen auf dem Bildschirm und klicke auf `Installieren`.
 
-Du wirst mit einem Hallo begrüßt, kannst ein Benutzerkonto erstellen und eine Sprache auswählen. Das Installationsprogramm bietet dir [Englisch](https://github.com/annaesvensson/yellow-install), [Deutsch](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) und [Schwedisch](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md) an. Darüber hinaus kannst du auswählen welche Art von Webseite du machen möchtest. Die Option `Kleine Webseite` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `Kleines Wiki` installiert zusätzlich noch die [Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md). Die Option `Kleines Blog` installiert zusätzlich noch die [Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md). Du kannst später weitere Erweiterungen installieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
+Du wirst mit einem Hallo begrüßt, kannst ein Benutzerkonto erstellen und eine Sprache auswählen. Das Installationsprogramm bietet [Englisch](https://github.com/annaesvensson/yellow-install), [Deutsch](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) und [Schwedisch](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md) an. Darüber hinaus kannst du auswählen welche Art von Webseite du machen möchtest. Die Option `Kleine Webseite` installiert die wichtigsten Dinge für eine kleine Webseite. Die Option `Kleines Wiki` installiert zusätzlich noch die [Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md). Die Option `Kleines Blog` installiert zusätzlich noch die [Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md). Du kannst später weitere Erweiterungen installieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
 
 Falls du Probleme bei der Installation hast, [siehe Fehlerbehebung](#fehlerbehebung).
 
@@ -94,14 +94,7 @@ Installation in der Befehlszeile überspringen:
 
 ## Einstellungen
 
-Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
-
-`system/extensions/yellow-system.ini` = Datei mit Systemeinstellungen  
-`system/extensions/yellow-language.ini` = Datei mit Spracheinstellungen  
-`system/extensions/yellow-user.ini` = Datei mit Benutzereinstellungen  
-`system/extensions/yellow-website.log` = Logdatei der Webseite  
-
-Die folgenden Systemeinstellungen werden bei der Installation geändert:
+Die folgenden Einstellungen können in der Datei `system/extensions/yellow-system.ini` vorgenommen werden:
 
 `Sitename` = Name der Webseite  
 `Author` = Name des Webmasters  
@@ -109,13 +102,25 @@ Die folgenden Systemeinstellungen werden bei der Installation geändert:
 `From` = E-Mail für ausgehende Nachrichten  
 `Language` = Standard-Sprache, z.B. `de`  
 
-Die folgenden Inhaltsdateien werden bei der Installation geändert:
+Die folgenden Dateien werden bei der Installation geändert:
 
 `content/1-home/page.md` = Inhaltsdatei für die Startseite  
-`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite  
-`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite, [falls Wiki ausgewählt wurde](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md)  
-`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite, [falls Blog ausgewählt wurde](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md)  
 `content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
+`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite, [erfordert Edit-Erweiterung](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
+`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite, [erfordert Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md)  
+`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite, [erfordert Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md)  
+
+Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
+
+`system/extensions/yellow-system.ini` = Datei mit Systemeinstellungen  
+`system/extensions/yellow-language.ini` = Datei mit Spracheinstellungen  
+`system/extensions/yellow-user.ini` = Datei mit Benutzereinstellungen  
+`system/extensions/yellow-website.log` = Logdatei der Webseite  
+
+Die folgenden Dateien sind Teil des Aktualisieriungsmechanismus:
+
+`system/extensions/yellow-update-installed.ini` = Datei mit Aktualisierungseinstellungen für installierte Erweiterungen  
+`system/extensions/yellow-update-maintained.ini` = Datei mit Aktualisierungseinstellungen für gepflegte Erweiterungen  
 
 ## Danksagung
 
