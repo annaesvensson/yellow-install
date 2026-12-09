@@ -1,4 +1,4 @@
-# Install 1.0.7
+# Install 1.0.8
 
 Installera en helt ny webbplats. Installationsprogram för Yellow. Utvecklad av Anna Svensson.
 

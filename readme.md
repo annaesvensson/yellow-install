@@ -1,4 +1,4 @@
-# Install 1.0.7
+# Install 1.0.8
 
 Install a brand new website. Installer for Yellow. Developed by Anna Svensson.
 

@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.7";
+    const VERSION = "1.0.8";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -34,7 +34,6 @@ class YellowInstall {
                 $extension = $this->yellow->lookup->normaliseInput($this->yellow->page->getRequest("extension"));
                 $status = $this->yellow->lookup->normaliseInput($this->yellow->page->getRequest("status"));
                 $statusCode = $this->updateLog();
-                $statusCode = max($statusCode, $this->updateLanguages());
                 $errorMessage = $this->yellow->page->errorMessage;
                 $this->yellow->content->pages["root/"] = array();
                 $this->yellow->page = new YellowPage($this->yellow);
@@ -82,7 +81,6 @@ class YellowInstall {
                 $statusCode = 0;
             } elseif ($command=="skip" && $installation=="installation") {
                 $statusCode = $this->updateLog();
-                if ($statusCode==200) $statusCode = $this->updateLanguages();
                 if ($statusCode==200) $statusCode = $this->updateSettings(true);
                 if ($statusCode==200) $statusCode = $this->removeInstall();
                 if ($statusCode>=400) {
@@ -122,49 +120,6 @@ class YellowInstall {
             if (!is_file($fileName)) {
                 $statusCode = 500;
                 $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");
-            }
-        }
-        return $statusCode;
-    }
-    
-    // Update languages
-    public function updateLanguages() {
-        $statusCode = 200;
-        $path = $this->yellow->system->get("coreWorkerDirectory")."install-language.bin";
-        $zip = new ZipArchive();
-        if ($zip->open($path)===true) {
-            $pathBase = "";
-            if (preg_match("#^(.*\/).*?$#", $zip->getNameIndex(0), $matches)) $pathBase = $matches[1];
-            $fileData = $zip->getFromName($pathBase.$this->yellow->system->get("updateExtensionFile"));
-            foreach ($this->getLanguageExtensionsRequired($fileData) as $extension) {
-                $fileDataPhp = $zip->getFromName($pathBase."translations/$extension/$extension.php");
-                $fileDataIni = $zip->getFromName($pathBase."translations/$extension/extension.ini");
-                $statusCode = max($statusCode, $this->updateLanguageArchive($fileDataPhp, $fileDataIni, $pathBase, "install"));
-            }
-            $this->yellow->extension->load($this->yellow->system->get("coreWorkerDirectory"));
-            $this->yellow->language->load($this->yellow->system->get("coreExtensionDirectory").$this->yellow->system->get("coreLanguageFile"));
-            $zip->close();
-        } else {
-            $statusCode = 500;
-            $this->yellow->page->error($statusCode, "Can't read file '$path', file format not detected!");
-        }
-        return $statusCode;
-    }
-    
-    // Update language archive
-    public function updateLanguageArchive($fileDataPhp, $fileDataIni, $pathBase, $action) {
-        $statusCode = 200;
-        if ($this->yellow->extension->isExisting("update")) {
-            $settings = $this->yellow->toolbox->getTextSettings($fileDataIni, "");
-            $extension = lcfirst($settings->get("extension"));
-            $version = $settings->get("version");
-            $modified = strtotime($settings->get("published"));
-            $fileNamePhp = $this->yellow->system->get("coreWorkerDirectory").$extension.".php";
-            if (!is_string_empty($extension) && !is_string_empty($version) && !is_file($fileNamePhp)) {
-                $statusCode = max($statusCode, $this->yellow->extension->get("update")->updateExtensionSettings($extension, $action, $fileDataIni));
-                $statusCode = max($statusCode, $this->yellow->extension->get("update")->updateExtensionFile(
-                    $fileNamePhp, $fileDataPhp, $modified, 0, 0, "create", $extension));
-                $this->yellow->toolbox->log($statusCode==200 ? "info" : "error", ucfirst($action)." extension '".ucfirst($extension)." $version'");
             }
         }
         return $statusCode;
@@ -377,31 +332,6 @@ class YellowInstall {
             }
         }
         return $rewrite;
-    }
-    
-    // Return language extensions required
-    public function getLanguageExtensionsRequired($fileData) {
-        $extensions = array();
-        $languages = array();
-        foreach ($this->yellow->toolbox->getTextLines($fileData) as $line) {
-            if (preg_match("/^\s*(.*?)\s*:\s*(.*?)\s*$/", $line, $matches)) {
-                if (!is_string_empty($matches[1]) && !is_string_empty($matches[2]) && strposu($matches[1], "/")) {
-                    $extension = basename($matches[1]);
-                    $extension = $this->yellow->lookup->normaliseName($extension, true, true);
-                    list($entry, $flags) = $this->yellow->toolbox->getTextList($matches[2], ",", 2);
-                    $arguments = preg_split("/\s*,\s*/", trim($flags));
-                    $language = array_pop($arguments);
-                    if (preg_match("/^(.*)\.php$/", basename($entry))) {
-                        $languages[$language] = $extension;
-                    }
-                }
-            }
-        }
-        foreach ($this->getSystemLanguages("en, de, sv") as $language) {
-            if (isset($languages[$language])) array_push($extensions, $languages[$language]);
-        }
-        $extensions = array_slice($extensions, 0, 3);
-        return $extensions;
     }
     
     // Return extensions installed
