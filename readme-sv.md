@@ -14,8 +14,6 @@ Installera en helt ny webbplats. Installationsprogram för Yellow. Utvecklad av 
 
 Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogrammet erbjuder [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
-Om du har problem med installationen, [se felsökning](#felsökning).
-
 ## Hur man hoppar över installationen
 
 Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster. Detta är praktiskt för utvecklare och formgivare som vill köra installationer utan en webbläsare. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php skip installation`. Din webbsida är omedelbart tillgänglig. Om du är intresserad, det finns olika utvecklingsverktyg tillgängliga i kommandoraden. [Läs mer om kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-använder-kommandoraden).

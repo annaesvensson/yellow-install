@@ -14,8 +14,6 @@ Install a brand new website. Installer for Yellow. Developed by Anna Svensson.
 
 You are greeted with a hello, can create a user account and select a language. The installer offers [English](https://github.com/annaesvensson/yellow-install), [German](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) and [Swedish](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
-If you have problems with the installation, [see troubleshooting](#troubleshooting).
-
 ## How to skip the installation
 
 You can skip the installation at the command line. This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available. If you're interested, various development tools are available in the command line. [Learn more about the command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line).
