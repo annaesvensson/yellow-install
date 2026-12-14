@@ -99,7 +99,7 @@ Innehållsfil för hemsidan:
     ---
     Title: Hem
     ---
-    [image photo.jpg Exempel rounded]
+    [image photo.jpg Exempel]
 
     [edit - Du kan redigera den här sidan] eller använda en textredigerare.
 
@@ -116,15 +116,6 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `Email` = webmasterns email  
 `From` = email för utgående meddelanden  
 `Language` = standardspråk, t.ex. `sv`  
-
-Följande innehållsfiler kommer att ändras under installationen:
-
-`content/1-home/page.md` = innehållsfil för hemsidan  
-`content/shared/page-error-404.md` = innehållsfil för felsidan  
-`content/shared/footer.md` = innehållsfil för sidfoten  
-`content/shared/page-new-default.md` = innehållsfil för ny sida, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
-`content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [kräver wiki-tillägg](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
-`content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [kräver blogg-tillägg](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
 
 Följande filer är viktiga för webbplatsens funktion:
 

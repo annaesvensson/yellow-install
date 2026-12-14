@@ -99,7 +99,7 @@ Content file for home page:
     ---
     Title: Home
     ---
-    [image photo.jpg Example rounded]
+    [image photo.jpg Example]
 
     [edit - You can edit this page] or use a text editor.
 
@@ -116,15 +116,6 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `Email` = email of the webmaster  
 `From` = email for outgoing messages  
 `Language` = default language, e.g. `en`  
-
-The following files will be modified during the installation:
-
-`content/1-home/page.md` = content file for home page  
-`content/shared/page-error-404.md` = content file for error page  
-`content/shared/footer.md` = content file for page footer  
-`content/shared/page-new-default.md` = content file for new page, [requires edit extension](https://github.com/annaesvensson/yellow-edit)  
-`content/shared/page-new-wiki.md` = content file for new wiki page, [requires wiki extension](https://github.com/annaesvensson/yellow-wiki)  
-`content/shared/page-new-blog.md` = content file for new blog page, [requires blog extension](https://github.com/annaesvensson/yellow-blog)  
 
 The following files are important for the functionality of the website:
 

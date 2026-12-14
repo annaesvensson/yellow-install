@@ -99,7 +99,7 @@ Inhaltsdatei für die Startseite:
     ---
     Title: Startseite
     ---
-    [image photo.jpg Beispiel rounded]
+    [image photo.jpg Beispiel]
 
     [edit - Du kannst diese Seite bearbeiten] oder einen Texteditor benutzen.
 
@@ -116,15 +116,6 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `Email` = E-Mail des Webmasters  
 `From` = E-Mail für ausgehende Nachrichten  
 `Language` = Standard-Sprache, z.B. `de`  
-
-Die folgenden Dateien werden bei der Installation geändert:
-
-`content/1-home/page.md` = Inhaltsdatei für die Startseite  
-`content/shared/page-error-404.md` = Inhaltsdatei für Fehlerseite  
-`content/shared/footer.md` = Inhaltsdatei für Fußzeile  
-`content/shared/page-new-default.md` = Inhaltsdatei für neue Seite, [erfordert Edit-Erweiterung](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
-`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite, [erfordert Wiki-Erweiterung](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-de.md)  
-`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite, [erfordert Blog-Erweiterung](https://github.com/annaesvensson/yellow-blog/tree/main/readme-de.md)  
 
 Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
 
