@@ -20,7 +20,7 @@ Du kannst die Installation in der Befehlszeile überspringen. Das ist praktisch 
 
 ## Wie man eine Webseite bearbeitet
 
-Du kannst deine Webseite im Webbrowser oder Texteditor bearbeiten. Mache was am besten in deinen Arbeitsablauf passt. Falls du deine Webseite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeiten möchtest, kannst du das auf deiner Webseite machen unter `http://website/edit/`. Falls du deine Webseite auf deinem [Computer](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) bearbeiten möchtest, schau dir das `content`-Verzeichnis an. Probier es einfach mal aus. Ganz oben auf einer Seite kannst du `Title` und andere [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ändern. Darunter kannst du Text und Bilder ändern. [Weitere Informationen zu Textformatierung](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-de.md).
+Du kannst deine Webseite im Webbrowser oder Texteditor bearbeiten. Mache was am besten in deinen Arbeitsablauf passt. Falls du deine Webseite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeiten möchtest, kannst du das auf deiner Webseite machen unter `http://website/edit/`. Falls du deine Webseite im [Texteditor](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) bearbeiten möchtest, schau dir das Installations-Verzeichnis an. Das `content`-Verzeichnis enthält die Inhaltsdateien der Webseite. Hier bearbeitet man seine Webseite. Das `media`-Verzeichnis enthält die Mediendateien der Webseite. Hier speichert man seine Bilder und Dateien. Das `system`-Verzeichnis enthält die Systemdateien der Webseite. Hier findet man Konfigurationsdateien.
 
 ## Wie man eine Webseite anpasst
 
@@ -106,6 +106,14 @@ Inhaltsdatei für die Startseite:
 Installation in der Befehlszeile überspringen:
 
 `php yellow.php skip installation`  
+
+Statische Webseite in der Befehlszeile generieren:
+
+`php yellow.php generate`  
+
+Verfügbare Befehle in der Befehlszeile anzeigen:
+
+`php yellow.php`  
 
 ## Einstellungen
 

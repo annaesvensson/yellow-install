@@ -20,7 +20,7 @@ You can skip the installation at the command line. This is convenient for develo
 
 ## How to edit a website
 
-You can edit your website in a web browser or text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content` folder. Give it a try. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+You can edit your website in a web browser or text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [texteditor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folders. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can find configuration files here.
 
 ## How to customise a website
 
@@ -106,6 +106,14 @@ Content file for home page:
 Skipping the installation at the command line:
 
 `php yellow.php skip installation`  
+
+Generating static website at the command line:
+
+`php yellow.php generate`  
+
+Showing available commands at the command line:
+
+`php yellow.php`  
 
 ## Settings
 

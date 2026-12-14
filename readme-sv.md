@@ -20,7 +20,7 @@ Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster
 
 ## Hur man redigerar en webbplats
 
-Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i `content` mappen. Prova gärna. Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
+Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats i en [textredigerare](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i installationsmappen. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
 
 ## Hur man anpassar en webbplats
 
@@ -106,6 +106,14 @@ Innehållsfil för hemsidan:
 Hoppa över installationen på kommandoraden:
 
 `php yellow.php skip installation`  
+
+Generera statisk webbplats på kommandoraden:
+
+`php yellow.php generate`  
+
+Visa tillgängliga kommandona på kommandoraden:
+
+`php yellow.php`  
 
 ## Inställningar
 
