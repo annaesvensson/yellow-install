@@ -20,7 +20,7 @@ Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster
 
 ## Hur man redigerar en webbplats
 
-Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats i en [textredigerare](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i installationsmappen. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här.
+Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats i en [textredigerare](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i installationsmappen. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan hitta konfigurationsfilar här. [Läs mer om filsystemet](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-använder-filsystemet).
 
 ## Hur man anpassar en webbplats
 

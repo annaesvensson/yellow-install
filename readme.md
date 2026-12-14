@@ -20,7 +20,7 @@ You can skip the installation at the command line. This is convenient for develo
 
 ## How to edit a website
 
-You can edit your website in a web browser or in a text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folders. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can find configuration files here.
+You can edit your website in a web browser or in a text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folders. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can find configuration files here. [Learn more about the file system](https://github.com/annaesvensson/yellow-core#how-to-use-the-file-system).
 
 ## How to customise a website
 
