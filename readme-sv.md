@@ -22,6 +22,14 @@ Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster
 
 Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i `content` mappen. Prova gärna. Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
+## Hur man anpassar en webbplats
+
+Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av en webbplats.
+
+Det andra alternativet är att anpassa din webbplats med hjälp av [inställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
+
+Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-anpassar-html-och-css). Alla HTML-filer finns i `system/layouts` mappen. Alla CSS-filer finns i `system/themes` mappen. Du kan ändra dessa filer som du vill och även lägga till dina egna filer. Dina ändringar kommer inte att skrivas över när webbplatsen uppdateras.
+
 ## Felsökning
 
 <details>
@@ -86,6 +94,15 @@ Den motsvarande sidan stöds inte i en statisk webbplats. Det finns vissa teknis
 
 ## Exempel
 
+Innehållsfil för hemsidan:
+
+    ---
+    Title: Hem
+    ---
+    [image photo.jpg Exempel rounded]
+
+    [edit - Du kan redigera den här sidan] eller använda en textredigerare.
+
 Hoppa över installationen på kommandoraden:
 
 `php yellow.php skip installation`  
@@ -104,6 +121,7 @@ Följande innehållsfiler kommer att ändras under installationen:
 
 `content/1-home/page.md` = innehållsfil för hemsidan  
 `content/shared/page-error-404.md` = innehållsfil för felsidan  
+`content/shared/footer.md` = innehållsfil för sidfoten  
 `content/shared/page-new-default.md` = innehållsfil för ny sida, [kräver edit-tillägg](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida, [kräver wiki-tillägg](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md)  
 `content/shared/page-new-blog.md` = innehållsfil för ny bloggsida, [kräver blogg-tillägg](https://github.com/annaesvensson/yellow-blog/tree/main/readme-sv.md)  
