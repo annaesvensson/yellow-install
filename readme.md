@@ -26,11 +26,11 @@ At the top of a page you can change `Title` and other [page settings](https://gi
 
 ## How to customise a website
 
-The first option is to customise your website using [extensions](https://github.com/annaesvensson/yellow-update). There are extensions with additional features, languages and themes that you can install. The idea is that a new installation includes the most important things for a small website. You can install more extensions later and also make your own extensions. This allows you to customise nearly every aspect of a website.
+The first option is to customise your website using [extensions](https://github.com/annaesvensson/yellow-update). There are extensions with additional features, languages and themes that you can install. The idea is that a new installation includes the most important things for a small website. You can install more extensions later and also make your own extensions. This allows you to customise nearly every aspect of your website.
 
 The second option is to customise your website using [settings](https://github.com/annaesvensson/yellow-core#settings), for example the name of your website. The system settings contain the settings of your website and of all installed extensions. A new installation will automatically set `Sitename`, `Author`, `Email`, `From` and `Language`. All system settings are stored in file `system/extensions/yellow-system.ini`.
 
-The third option is to customise your website using [HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css). All HTML files are stored in your `system/layouts` folder. All CSS files are stored in your `system/themes` folder. You can change these files as you like and also add your own files. Your changes will not be overwritten when the website is updated.
+The third option is to customise your website using [HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css). All HTML files are stored in your `system/layouts` folder. All CSS files are stored in your `system/themes` folder. You can change these files as you like and also add your own files. Your changes will not be overwritten when the website is updated. As a web developer you will probably quickly find your way around the directory structure. For sophisticated customisations there's an [API for developers and designers](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Troubleshooting
 
