@@ -12,7 +12,7 @@ Installera en helt ny webbplats. Installationsprogram för Yellow. Utvecklad av 
 4. Öppna din webbplats i en webbläsare, du hälsas med ett hej.
 5. Följ instruktionerna på skärmen och klicka på `Installera`.
 
-Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogrammet erbjuder [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Du kan installera fler tillägg senare. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
+Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogrammet erbjuder [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md).
 
 ## Hur man hoppar över installationen
 
@@ -26,7 +26,7 @@ Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https
 
 ## Hur man anpassar en webbplats
 
-Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av din webbplats.
+Det första alternativet är att anpassa din webbplats med hjälp av [tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md). Det finns tillägg med ytterligare funktioner, språk och teman som du kan installera. Tanken är att en ny installation inkluderar de viktigaste sakerna för en liten webbsida. Du kan installera fler tillägg senare och även göra dina egna tillägg. Detta ger dig möjlighet att anpassa nästan alla aspekter av en webbplats.
 
 Det andra alternativet är att anpassa din webbplats med hjälp av [inställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar), till exempel namnet på din webbplats. Systeminställningarna innehåller inställningarna för din webbplats och för alla installerade tillägg. En ny installation kommer automatiskt att ställa in `Sitename`, `Author`, `Email`, `From` och `Language`. Alla systeminställningar lagras i filen `system/extensions/yellow-system.ini`.
 

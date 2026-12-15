@@ -12,7 +12,7 @@ Install a brand new website. Installer for Yellow. Developed by Anna Svensson.
 4. Open your website in a web browser, you are greeted with a hello.
 5. Follow the instructions on screen and click `Install`.
 
-You are greeted with a hello, can create a user account and select a language. The installer offers [English](https://github.com/annaesvensson/yellow-install), [German](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) and [Swedish](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog). You can install more extensions later. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
+You are greeted with a hello, can create a user account and select a language. The installer offers [English](https://github.com/annaesvensson/yellow-install), [German](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) and [Swedish](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog).
 
 ## How to skip the installation
 
@@ -26,7 +26,7 @@ At the top of a page you can change `Title` and other [page settings](https://gi
 
 ## How to customise a website
 
-The first option is to customise your website using [extensions](https://github.com/annaesvensson/yellow-update). There are extensions with additional features, languages and themes that you can install. The idea is that a new installation includes the most important things for a small website. You can install more extensions later and also make your own extensions. This allows you to customise nearly every aspect of your website.
+The first option is to customise your website using [extensions](https://github.com/annaesvensson/yellow-update). There are extensions with additional features, languages and themes that you can install. The idea is that a new installation includes the most important things for a small website. You can install more extensions later and also make your own extensions. This allows you to customise nearly every aspect of a website.
 
 The second option is to customise your website using [settings](https://github.com/annaesvensson/yellow-core#settings), for example the name of your website. The system settings contain the settings of your website and of all installed extensions. A new installation will automatically set `Sitename`, `Author`, `Email`, `From` and `Language`. All system settings are stored in file `system/extensions/yellow-system.ini`.
 
