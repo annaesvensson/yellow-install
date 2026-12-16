@@ -1,6 +1,6 @@
 # Install 1.0.8
 
-Eine brandneue Webseite installieren. Installationsprogramm für Yellow. Entwickelt von Anna Svensson.
+Eine brandneue Webseite installieren. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot-de.png" alt="Bildschirmfoto" /></p>
 

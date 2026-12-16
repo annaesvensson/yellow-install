@@ -1,6 +1,6 @@
 # Install 1.0.8
 
-Install a brand new website. Installer for Yellow. Developed by Anna Svensson.
+Install a brand new website. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
