@@ -16,7 +16,7 @@ Du wirst mit einem Hallo begrüßt, kannst ein Benutzerkonto erstellen und eine 
 
 ## Wie man die Installation überspringt
 
-Du kannst die Installation in der Befehlszeile überspringen. Das ist praktisch für Entwickler und Designer die Installationen ohne einen Webbrowser durchführen möchten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php skip installation`. Deine Webseite ist sofort erreichbar. Falls du interessiert bist, es stehen verschiedene Entwicklungswerkzeuge in der Befehlszeile zur Verfügung. [Weitere Informationen zur Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt).
+Du kannst die Installation in der Befehlszeile überspringen. Das ist praktisch für Entwickler und Designer die Installationen ohne einen Webbrowser durchführen möchten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php skip installation`. Deine Webseite ist sofort erreichbar. Falls du interessiert bist, es stehen verschiedene Entwicklungswerkzeuge in der Befehlszeile zur Verfügung. [Weitere Informationen zur Befehlszeile](#wie-man-die-befehlszeile-benutzt).
 
 ## Wie man eine Webseite bearbeitet
 
@@ -31,6 +31,25 @@ Die erste Möglichkeit besteht darin, deine Webseite mithilfe von [Erweiterungen
 Die zweite Möglichkeit besteht darin, deine Webseite mithilfe von [Einstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen) anpassen, beispielsweise den Namen deiner Webseite. Die Systemeinstellungen enthalten die Einstellungen der Webseite und aller installierten Erweiterungen. Bei einer Neuinstallation werden `Sitename`, `Author`, `Email`, `From` und `Language` automatisch festgelegt. Alle Systemeinstellungen werden in der Datei `system/extensions/yellow-system.ini` gespeichert.
 
 Die dritte Möglichkeit besteht darin, deine Webseite mithilfe von [HTML und CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-html-und-css-anpasst) anzupassen. Alle HTML-Dateien befinden sich im `system/layouts`-Verzeichnis. Alle CSS-Dateien befinden sich im `system/themes`-Verzeichnis. Du kannst diese Dateien beliebig ändern und auch deine eigenen Dateien hinzufügen. Deine Änderungen werden bei der Aktualisierung der Webseite nicht überschrieben.
+
+## Wie man die Befehlszeile benutzt
+
+Für Entwickler und Designer stehen verschiedene Entwicklungswerkzeuge in der Befehlszeile zur Verfügung. Das gibt dir beispielsweise die Möglichkeit eine statische Webseite zu generieren. Die verfügbaren Befehle hängen von den installierten Erweiterungen ab. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php`, um die verfügbaren Befehle anzuzeigen.
+
+Die folgenden Befehle sind verfügbar:
+
+`php yellow.php about` = Erweiterungen anzeigen, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
+`php yellow.php check` = Defekte Links finden, [erfordert Check-Erweiterung](https://github.com/annaesvensson/yellow-check/tree/main/readme-de.md)  
+`php yellow.php clean` = Statische Webseite löschen, [erfordert Generate-Erweiterung](https://github.com/annaesvensson/yellow-generate/tree/main/readme-de.md)  
+`php yellow.php generate` = Statische Webseite generieren, [erfordert Generate-Erweiterung](https://github.com/annaesvensson/yellow-generate/tree/main/readme-de.md)  
+`php yellow.php install` = Erweiterungen installieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
+`php yellow.php maintain` = Erweiterungen pflegen, [erfordert Maintain-Erweiterung](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-de.md)  
+`php yellow.php serve` = Webserver starten, [erfordert Serve-Erweiterung](https://github.com/annaesvensson/yellow-serve/tree/main/readme-de.md)  
+`php yellow.php skip installation` = Installation überspringen, [erfordert Install-Erweiterung](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md)  
+`php yellow.php traffic` = Zugriffsanalysen erstellen, [erfordert Traffic-Erweiterung](https://github.com/annaesvensson/yellow-traffic/tree/main/readme-de.md)  
+`php yellow.php uninstall` = Erweiterungen deinstallieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
+`php yellow.php update` = Erweiterungen aktualisieren, [erfordert Update-Erweiterung](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md)  
+`php yellow.php user` = Benutzerkonten erstellen, [erfordert Edit-Erweiterung](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
 
 ## Fehlerbehebung
 

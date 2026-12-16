@@ -16,7 +16,7 @@ You are greeted with a hello, can create a user account and select a language. T
 
 ## How to skip the installation
 
-You can skip the installation at the command line. This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available. If you're interested, various development tools are available in the command line. [Learn more about the command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line).
+You can skip the installation at the command line. This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available. If you're interested, various development tools are available in the command line. [Learn more about the command line](#how-to-use-the-command-line).
 
 ## How to edit a website
 
@@ -31,6 +31,25 @@ The first option is to customise your website using [extensions](https://github.
 The second option is to customise your website using [settings](https://github.com/annaesvensson/yellow-core#settings), for example the name of your website. The system settings contain the settings of your website and of all installed extensions. A new installation will automatically set `Sitename`, `Author`, `Email`, `From` and `Language`. All system settings are stored in file `system/extensions/yellow-system.ini`.
 
 The third option is to customise your website using [HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css). All HTML files are stored in your `system/layouts` folder. All CSS files are stored in your `system/themes` folder. You can change these files as you like and also add your own files. Your changes will not be overwritten when the website is updated.
+
+## How to use the command line
+
+For developers and designers there are various development tools available at the command line. This allows you, for example, to generate a static website. The available commands depend on extensions installed. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php` to show available commands.
+
+The following commands are available:
+
+`php yellow.php about` = Show extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
+`php yellow.php check` = Find broken links, [requires check extension](https://github.com/annaesvensson/yellow-check)  
+`php yellow.php clean` = Clean static website, [requires generate extension](https://github.com/annaesvensson/yellow-generate)  
+`php yellow.php generate` = Generate static website, [requires generate extension](https://github.com/annaesvensson/yellow-generate)  
+`php yellow.php install` = Install extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
+`php yellow.php maintain` = Maintain extensions, [requires maintain extension](https://github.com/annaesvensson/yellow-maintain)  
+`php yellow.php serve` = Start web server, [requires serve extension](https://github.com/annaesvensson/yellow-serve)  
+`php yellow.php skip installation` = Skip installation, [requires install extension](https://github.com/annaesvensson/yellow-install)  
+`php yellow.php traffic` = Create traffic analytics, [requires traffic extension](https://github.com/annaesvensson/yellow-traffic)  
+`php yellow.php uninstall` = Uninstall extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
+`php yellow.php update` = Update extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
+`php yellow.php user` = Create user accounts, [requires edit extension](https://github.com/annaesvensson/yellow-edit)  
 
 ## Troubleshooting
 
