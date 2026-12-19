@@ -65,7 +65,7 @@ Installera den aktuella PHP-versionen på din webbserver. Du behöver `PHP 7.0` 
 
 <details>
 <summary>Yellow requires PHP xxx extension</summary><br />
-Installera saknade PHP-tillägget på din webbserver. Du behöver `curl gd mbstring zip`. Tänk på att webbservern och kommandoraden kan använda olika PHP-versioner. Det rekommenderas att använda samma PHP-versionen. Så snart webbplatsen hittar de nödvändiga PHP-tilläggen bör problemet lösas.
+Installera saknade PHP-tillägget på din webbserver. Du behöver `curl gd mbstring zip`. Tänk på att webbservern och kommandoraden kan använda olika PHP-tillägg. Det rekommenderas att använda samma PHP-tillägg. Så snart webbplatsen hittar de nödvändiga PHP-tilläggen bör problemet lösas.
 </details>
 
 <details>
@@ -151,12 +151,9 @@ Följande filer är viktiga för webbplatsens funktion:
 `system/extensions/yellow-system.ini` = fil med systeminställningar  
 `system/extensions/yellow-language.ini` = fil med språkinställningar  
 `system/extensions/yellow-user.ini` = fil med användarinställningar  
-`system/extensions/yellow-website.log` = webbplatsens loggfil  
-
-Följande filer är del av uppdateringsmekanismen:
-
 `system/extensions/yellow-update-installed.ini` = fil med uppdateringsinställningar för installerade tillägg  
 `system/extensions/yellow-update-maintained.ini` = fil med uppdateringsinställningar för underhållna tillägg  
+`system/extensions/yellow-website.log` = webbplatsens loggfil  
 
 ## Tack
 

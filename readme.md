@@ -65,7 +65,7 @@ Install the current PHP version on your web server. You need `PHP 7.0` or higher
 
 <details>
 <summary>Yellow requires PHP xxx extension</summary><br />
-Install the missing PHP extension on your web server. You need `curl gd mbstring zip`. Please keep in mind that the web server and the command line may use different PHP versions. It's recommended to use the same PHP version. As soon as the website finds the required PHP extensions, the problem should be resolved.
+Install the missing PHP extension on your web server. You need `curl gd mbstring zip`. Please keep in mind that the web server and the command line may use different PHP extensions. It's recommended to use the same PHP extensions. As soon as the website finds the required PHP extensions, the problem should be resolved.
 </details>
 
 <details>
@@ -151,12 +151,9 @@ The following files are important for the functionality of the website:
 `system/extensions/yellow-system.ini` = file with system settings  
 `system/extensions/yellow-language.ini` = file with language settings  
 `system/extensions/yellow-user.ini` = file with user settings  
-`system/extensions/yellow-website.log` = log file of the website 
-
-The following files are part of the update mechanism:
-
 `system/extensions/yellow-update-installed.ini` = file with update settings for installed extensions  
 `system/extensions/yellow-update-maintained.ini` = file with update settings for maintained extensions  
+`system/extensions/yellow-website.log` = log file of the website 
 
 ## Acknowledgements
 

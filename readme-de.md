@@ -65,7 +65,7 @@ Installiere die aktuelle PHP-Version auf deinem Webserver. Du benötigst `PHP 7.
 
 <details>
 <summary>Yellow requires PHP xxx extension</summary><br />
-Installiere die fehlende PHP-Erweiterung auf deinem Webserver. Du benötigst `curl gd mbstring zip`. Denke daran dass der Webserver und die Befehlszeile möglicherweise unterschiedliche PHP-Versionen verwenden. Es wird empfohlen die gleiche PHP-Version zu verwenden. Sobald die Webseite die notwendigen PHP-Erweiterungen findet, sollte das Problem behoben sein.
+Installiere die fehlende PHP-Erweiterung auf deinem Webserver. Du benötigst `curl gd mbstring zip`. Denke daran dass der Webserver und die Befehlszeile möglicherweise unterschiedliche PHP-Erweiterungen verwenden. Es wird empfohlen die gleichen PHP-Erweiterungen zu verwenden. Sobald die Webseite die notwendigen PHP-Erweiterungen findet, sollte das Problem behoben sein.
 </details>
 
 <details>
@@ -151,12 +151,9 @@ Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
 `system/extensions/yellow-system.ini` = Datei mit Systemeinstellungen  
 `system/extensions/yellow-language.ini` = Datei mit Spracheinstellungen  
 `system/extensions/yellow-user.ini` = Datei mit Benutzereinstellungen  
-`system/extensions/yellow-website.log` = Logdatei der Webseite  
-
-Die folgenden Dateien sind Teil des Aktualisieriungsmechanismus:
-
 `system/extensions/yellow-update-installed.ini` = Datei mit Aktualisierungseinstellungen für installierte Erweiterungen  
 `system/extensions/yellow-update-maintained.ini` = Datei mit Aktualisierungseinstellungen für gepflegte Erweiterungen  
+`system/extensions/yellow-website.log` = Logdatei der Webseite  
 
 ## Danksagung
 
