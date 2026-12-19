@@ -1,4 +1,4 @@
-# Install 1.0.8
+# Install 1.0.9
 
 Install a brand new website. Extension for Yellow. Developed by Anna Svensson.
 

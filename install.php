@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.8";
+    const VERSION = "1.0.9";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -40,15 +40,17 @@ class YellowInstall {
                 $this->yellow->page->setRequestInformation($scheme, $address, $base, $location, $fileName, false);
                 $this->yellow->page->parseMeta($this->getRawDataInstall(), $statusCode, $errorMessage);
                 $this->yellow->page->parseContent();
+                $this->yellow->page->sharedPages = array();
                 $this->yellow->page->parsePage();
                 if ($status=="install") $status = $this->updateExtensions($extension)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateUser($email, $password, $author, $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateAuthentication($scheme, $address, $base, $email)==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "installHome", "/")==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "installDefault", "/shared/page-new-default")==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "installWiki", "/shared/page-new-wiki")==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "installBlog", "/shared/page-new-blog")==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateContent($language, "coreError404", "/shared/page-error-404")==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/", "installHome", $language)==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/shared/page-new-default", "installDefault", $language)==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/shared/page-new-wiki", "installWiki", $language)==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/shared/page-new-blog", "installBlog", $language)==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/shared/page-error-404", "coreError404", $language)==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateSitename("/shared/footer")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateSettings()==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->removeInstall()==200 ? "done" : "error";
             } else {
@@ -176,7 +178,7 @@ class YellowInstall {
     }
     
     // Update content
-    public function updateContent($language, $name, $location) {
+    public function updateContent($location, $name, $language) {
         $statusCode = 200;
         $fileName = $this->yellow->lookup->findFileFromContentLocation($location);
         $fileData = str_replace("\r\n", "\n", $this->yellow->toolbox->readFile($fileName));
@@ -187,6 +189,23 @@ class YellowInstall {
             $textOld = str_replace("\\n", "\n", $this->yellow->language->getText("{$name}Text", "en"));
             $textNew = str_replace("\\n", "\n", $this->yellow->language->getText("{$name}Text", $language));
             $fileData = str_replace($textOld, $textNew, $fileData);
+            if (!$this->yellow->toolbox->writeFile($fileName, $fileData)) {
+                $statusCode = 500;
+                $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");
+            }
+        }
+        return $statusCode;
+    }
+    
+    // Update sitename
+    public function updateSitename($location) {
+        $statusCode = 200;
+        $fileName = $this->yellow->lookup->findFileFromContentLocation($location);
+        $fileData = str_replace("\r\n", "\n", $this->yellow->toolbox->readFile($fileName));
+        if (!is_string_empty($fileData)) {
+            $sitenameOld = "Website";
+            $sitenameNew = $this->yellow->toolbox->detectServerSitename();
+            $fileData = str_replace($sitenameOld, $sitenameNew, $fileData);
             if (!$this->yellow->toolbox->writeFile($fileName, $fileData)) {
                 $statusCode = 500;
                 $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");

@@ -1,4 +1,4 @@
-# Install 1.0.8
+# Install 1.0.9
 
 Eine brandneue Webseite installieren. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
