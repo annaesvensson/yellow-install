@@ -1,4 +1,4 @@
 ---
 Title: Page footer
 ---
-Copyright © Website
+Copyright © Yellow

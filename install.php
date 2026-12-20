@@ -50,7 +50,7 @@ class YellowInstall {
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-wiki", "installWiki", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-blog", "installBlog", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-error-404", "coreError404", $language)==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateSitename("/shared/footer")==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateSitename("/shared/page-footer")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateSettings()==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->removeInstall()==200 ? "done" : "error";
             } else {
@@ -203,7 +203,7 @@ class YellowInstall {
         $fileName = $this->yellow->lookup->findFileFromContentLocation($location);
         $fileData = str_replace("\r\n", "\n", $this->yellow->toolbox->readFile($fileName));
         if (!is_string_empty($fileData)) {
-            $sitenameOld = "Website";
+            $sitenameOld = "Yellow";
             $sitenameNew = $this->yellow->toolbox->detectServerSitename();
             $fileData = str_replace($sitenameOld, $sitenameNew, $fileData);
             if (!$this->yellow->toolbox->writeFile($fileName, $fileData)) {
