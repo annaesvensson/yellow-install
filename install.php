@@ -50,7 +50,7 @@ class YellowInstall {
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-wiki", "installWiki", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-blog", "installBlog", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-error-404", "coreError404", $language)==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateSitename("/shared/page-footer")==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateSitename("/shared/page-footer-default")==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateSettings()==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->removeInstall()==200 ? "done" : "error";
             } else {
