@@ -1,4 +1,4 @@
-# Install 1.0.9
+# Install 1.0.10
 
 Install a brand new website. Extension for Yellow. Developed by Anna Svensson.
 
@@ -16,7 +16,7 @@ You are greeted with a hello, can create a user account and select a language. T
 
 ## How to edit a website
 
-You can edit your website in a web browser or in a text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folders. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can configure the [system settings](https://github.com/annaesvensson/yellow-core#settings-system) here.
+You can edit your website in a web browser or in a text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folder. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can configure the [system settings](https://github.com/annaesvensson/yellow-core#settings-system) here.
 
 At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. If you want that a different title is shown in the navigation, use `TitleNavigation` with a short title for the navigation. Text formatting with Markdown is supported. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 

@@ -1,4 +1,4 @@
-# Install 1.0.9
+# Install 1.0.10
 
 Installera en helt ny webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
 

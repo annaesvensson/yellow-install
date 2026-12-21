@@ -2,7 +2,7 @@
 // Install extension, https://github.com/annaesvensson/yellow-install
 
 class YellowInstall {
-    const VERSION = "1.0.9";
+    const VERSION = "1.0.10";
     const PRIORITY = "1";
     public $yellow;                 // access to API
     
@@ -50,7 +50,7 @@ class YellowInstall {
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-wiki", "installWiki", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-new-blog", "installBlog", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateContent("/shared/page-error-404", "coreError404", $language)==200 ? "ok" : "error";
-                if ($status=="ok") $status = $this->updateSitename("/shared/page-footer-default")==200 ? "ok" : "error";
+                if ($status=="ok") $status = $this->updateContent("/shared/page-footer-default", "InstallFooter", $language)==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->updateSettings()==200 ? "ok" : "error";
                 if ($status=="ok") $status = $this->removeInstall()==200 ? "done" : "error";
             } else {
@@ -182,31 +182,17 @@ class YellowInstall {
         $statusCode = 200;
         $fileName = $this->yellow->lookup->findFileFromContentLocation($location);
         $fileData = str_replace("\r\n", "\n", $this->yellow->toolbox->readFile($fileName));
-        if (!is_string_empty($fileData) && $language!="en") {
+        if (!is_string_empty($fileData)) {
             $titleOld = "Title: ".$this->yellow->language->getText("{$name}Title", "en")."\n";
             $titleNew = "Title: ".$this->yellow->language->getText("{$name}Title", $language)."\n";
-            $fileData = str_replace($titleOld, $titleNew, $fileData);
+            $fileDataNew = str_replace($titleOld, $titleNew, $fileData);
             $textOld = str_replace("\\n", "\n", $this->yellow->language->getText("{$name}Text", "en"));
             $textNew = str_replace("\\n", "\n", $this->yellow->language->getText("{$name}Text", $language));
-            $fileData = str_replace($textOld, $textNew, $fileData);
-            if (!$this->yellow->toolbox->writeFile($fileName, $fileData)) {
-                $statusCode = 500;
-                $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");
+            $fileDataNew = str_replace($textOld, $textNew, $fileDataNew);
+            if ($name=="InstallFooter") {
+                $fileDataNew = str_replace("Yellow", $this->yellow->toolbox->detectServerSitename(), $fileDataNew);
             }
-        }
-        return $statusCode;
-    }
-    
-    // Update sitename
-    public function updateSitename($location) {
-        $statusCode = 200;
-        $fileName = $this->yellow->lookup->findFileFromContentLocation($location);
-        $fileData = str_replace("\r\n", "\n", $this->yellow->toolbox->readFile($fileName));
-        if (!is_string_empty($fileData)) {
-            $sitenameOld = "Yellow";
-            $sitenameNew = $this->yellow->toolbox->detectServerSitename();
-            $fileData = str_replace($sitenameOld, $sitenameNew, $fileData);
-            if (!$this->yellow->toolbox->writeFile($fileName, $fileData)) {
+            if ($fileData!=$fileDataNew && !$this->yellow->toolbox->writeFile($fileName, $fileDataNew)) {
                 $statusCode = 500;
                 $this->yellow->page->error($statusCode, "Can't write file '$fileName'!");
             }
