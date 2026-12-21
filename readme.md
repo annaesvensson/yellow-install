@@ -14,10 +14,6 @@ Install a brand new website. Extension for Yellow. Developed by Anna Svensson.
 
 You are greeted with a hello, can create a user account and select a language. The installer offers [English](https://github.com/annaesvensson/yellow-install), [German](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) and [Swedish](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). You can also choose what kind of website you want to make. The `Small website` option installs the most important things for a small website. The `Small wiki` option also installs the [wiki extension](https://github.com/annaesvensson/yellow-wiki). The `Small blog` option also installs the [blog extension](https://github.com/annaesvensson/yellow-blog).
 
-## How to skip the installation
-
-You can skip the installation at the command line. This is convenient for developers and designers who want to run installations without a web browser. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php skip installation`. Your website is immediately available. If you're interested, various development tools are available in the command line. [Learn more about the command line](#how-to-use-the-command-line).
-
 ## How to edit a website
 
 You can edit your website in a web browser or in a text editor. Do what fits best into your workflow. If you want to edit your website in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/`. If you want to edit your website in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your installation folders. The `content` folder contains the content files of the website. You can edit your website here. The `media` folder contains the media files of the website. You can store your images and files here. The `system` folder contains the system files of the website. You can configure the [system settings](https://github.com/annaesvensson/yellow-core#settings-system) here.
@@ -34,7 +30,7 @@ The third option is to customise your website using [HTML and CSS](https://githu
 
 ## How to use the command line
 
-For developers and designers there are various development tools available at the command line. This allows you, for example, to generate a static website. The available commands depend on extensions installed. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php` to show available commands.
+For developers and designers there are various [development tools](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md#tools) available at the command line. This allows you, for example, to generate a static website. The available commands depend on extensions installed. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php` to show available commands.
 
 The following commands are available:
 
@@ -45,7 +41,7 @@ The following commands are available:
 `php yellow.php install` = Install extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
 `php yellow.php maintain` = Maintain extensions, [requires maintain extension](https://github.com/annaesvensson/yellow-maintain)  
 `php yellow.php serve` = Start web server, [requires serve extension](https://github.com/annaesvensson/yellow-serve)  
-`php yellow.php skip installation` = Skip installation, [requires install extension](https://github.com/annaesvensson/yellow-install)  
+`php yellow.php skip installation` = Skip installation at the command line  
 `php yellow.php traffic` = Create traffic analytics, [requires traffic extension](https://github.com/annaesvensson/yellow-traffic)  
 `php yellow.php uninstall` = Uninstall extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  
 `php yellow.php update` = Update extensions, [requires update extension](https://github.com/annaesvensson/yellow-update)  

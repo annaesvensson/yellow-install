@@ -14,10 +14,6 @@ Installera en helt ny webbplats. Tillägg för Yellow. Utvecklad av Anna Svensso
 
 Du hälsas med ett hej, kan skapa ett användarkonto och välja ett språk. Installationsprogrammet erbjuder [engelska](https://github.com/annaesvensson/yellow-install), [tyska](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) och [svenska](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Dessutom kan du välja vilken typ av webbplats du vill göra. Alternativet `Liten webbsida` installerar de viktigaste funktionerna för en liten webbsida. Alternativet `Liten wiki` installerar också [wiki-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md). Alternativet `Liten blogg` installerar också [blogg-tillägget](https://github.com/annaesvensson/yellow-wiki/tree/main/readme-sv.md).
 
-## Hur man hoppar över installationen
-
-Du kan hoppa över installationen på kommandoraden. Öppna ett terminalfönster. Detta är praktiskt för utvecklare och formgivare som vill köra installationer utan en webbläsare. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php skip installation`. Din webbsida är omedelbart tillgänglig. Om du är intresserad, det finns olika utvecklingsverktyg tillgängliga i kommandoraden. [Läs mer om kommandoraden](#hur-man-använder-kommandoraden).
-
 ## Hur man redigerar en webbplats
 
 Du kan redigera din webbplats i en webbläsare eller i en textredigerare. Gör det som passar bäst in i ditt arbetsflöde. Om du vill redigera din webbplats i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra det på din webbplats på `http://website/edit/`. Om du vill redigera din webbplats i en [textredigerare](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md) kan du titta i installationsmappen. Mappen `content` innehåller webbplatsens innehållsfilerna. Du kan redigera din webbplats här. Mappen `media` innehåller webbplatsens mediefilerna. Du kan lagra dina bilder och filer här. Mappen `system` innehåller webbplatsens systemfilerna. Du kan konfigurera [systeminställningarna](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-system) här. 
@@ -34,7 +30,7 @@ Det tredje alternativet är att anpassa din webbplats med hjälp av [HTML och CS
 
 ## Hur man använder kommandoraden
 
-För utvecklare och formgivare finns olika utvecklingsverktyg tillgängliga i kommandoraden. Detta ger dig möjlighet att till exempel generera en statisk webbplats. De tillgängliga kommandona beror på installerade tillägg. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php` för att visa tillgängliga kommandona.
+För utvecklare och formgivare finns olika [utvecklingsverktyg](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md#tools) tillgängliga i kommandoraden. Detta ger dig möjlighet att till exempel generera en statisk webbplats. De tillgängliga kommandona beror på installerade tillägg. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php` för att visa tillgängliga kommandona.
 
 Följande kommandon är tillgängliga:
 
@@ -45,7 +41,7 @@ Följande kommandon är tillgängliga:
 `php yellow.php install` = Installera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
 `php yellow.php maintain` = Underhålla tillägg, [kräver maintain-tillägg](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-sv.md)  
 `php yellow.php serve` = Starta webbserver, [kräver serve-tillägg](https://github.com/annaesvensson/yellow-serve/tree/main/readme-sv.md)  
-`php yellow.php skip installation` = Hoppa över installationen, [kräver install-tillägg](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md)  
+`php yellow.php skip installation` = Hoppa över installationen på kommandoraden  
 `php yellow.php traffic` = Skapa trafikanalyser, [kräver traffic-tillägg](https://github.com/annaesvensson/yellow-traffic/tree/main/readme-sv.md)  
 `php yellow.php uninstall` = Avinstallera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
 `php yellow.php update` = Uppdatera tillägg, [kräver update-tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md)  
