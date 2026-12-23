@@ -91,7 +91,7 @@ Die Datei kann nicht ins Dateisystem geschrieben werden. Führe den Befehl `chmo
 
 <details>
 <summary>Can't upload file</summary><br />
-Die Datei kann nicht hochgeladen werden. Das passiert in der Regel wenn eine Datei zu gross ist, ein Dateiformat nicht unterstützt wird oder du nicht die notwendigen Benutzer-Zugriffsrechte besitzt. Die Fehlermeldung sagt dir den genauen Grund, warum die Datei nicht hochgeladen werden kann. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
+Die Datei kann nicht hochgeladen werden. Das passiert in der Regel wenn eine Datei zu groß ist, ein Dateiformat nicht unterstützt wird oder du nicht die notwendigen Benutzer-Zugriffsrechte besitzt. Die Fehlermeldung sagt dir den genauen Grund, warum die Datei nicht hochgeladen werden kann. Wende dich an den Webmaster, falls diese Fehlermeldung ständig angezeigt wird.
 </details>
 
 <details>
