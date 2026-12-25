@@ -1,6 +1,6 @@
 # Yellow web server configuration
 
-You can use one of the following configurations:
+You can use one of the following configurations for your web server:
 
 <a id="apache"></a>`.htaccess` file for the Apache and LiteSpeed web server:
 
@@ -15,12 +15,12 @@ RewriteRule ^ yellow.php [L]
 </IfModule>
 ```
 
-<a id="caddy"></a>``Caddyfile` file for the Caddy web server:
+<a id="caddy"></a>`Caddyfile` file for the Caddy web server:
 
 ```
 example.com {
    root * /var/www/example
-?    file_server
+   file_server
    php_fastcgi 127.0.0.1:9000	
    try_files {path} /index.html /yellow.php
    
@@ -32,7 +32,7 @@ example.com {
 }
 ```
 
-<a id="nginx"></a>``nginx.conf` file for the Nginx web server:
+<a id="nginx"></a>`nginx.conf` file for the Nginx web server:
 
 ```
 server {
