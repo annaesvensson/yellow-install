@@ -153,10 +153,10 @@ Följande filer är viktiga för webbplatsens funktion:
 
 Följande webbservrar stöds:
 
-Apache = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
-Caddy = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#caddy)  
-LiteSpeed = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
-Nginx = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#nginx)  
+Apache = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#apache)  
+Caddy = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#caddy)  
+LiteSpeed = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#apache)  
+Nginx = [se exempelkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#nginx)  
 
 ## Tack
 

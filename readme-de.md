@@ -153,10 +153,10 @@ Die folgenden Dateien sind wichtig für die Funktionsweise der Webseite:
 
 Die folgenden Webserver werden unterstûtzt:
 
-Apache = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
-Caddy = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#caddy)  
-LiteSpeed = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
-Nginx = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#nginx)  
+Apache = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#apache)  
+Caddy = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#caddy)  
+LiteSpeed = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#apache)  
+Nginx = [siehe Beispielkonfiguration](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-web-server-configuration.md#nginx)  
 
 ## Danksagung
 
