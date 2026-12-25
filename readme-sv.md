@@ -151,6 +151,13 @@ Följande filer är viktiga för webbplatsens funktion:
 `system/extensions/yellow-update-maintained.ini` = fil med uppdateringsinställningar för underhållna tillägg  
 `system/extensions/yellow-website.log` = webbplatsens loggfil  
 
+Följande webbservrar stöds:
+
+Apache = [se .htaccess-filen](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
+Caddy = [se Caddyfile-filen](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#caddy)  
+LiteSpeed = [se .htaccess-filen](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
+Nginx = [se nginx.conf-filen](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#nginx)  
+
 ## Tack
 
 Detta tillägg innehåller bidrag från David Fehrmann och Mark Seuffert. Tack för ett bra jobb.

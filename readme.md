@@ -151,6 +151,13 @@ The following files are important for the functionality of the website:
 `system/extensions/yellow-update-maintained.ini` = file with update settings for maintained extensions  
 `system/extensions/yellow-website.log` = log file of the website 
 
+The following web servers are supported:
+
+Apache = [see .htaccess file](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
+Caddy = [see Caddyfile file](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#caddy)  
+LiteSpeed = [see .htaccess file](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#apache)  
+Nginx = [see nginx.conf file](https://github.com/annaesvensson/yellow-install/blob/main/yellow-web-server-configuration.md#nginx)  
+
 ## Acknowledgements
 
 This extension includes contributions by David Fehrmann and Mark Seuffert. Thank you for the good work.
