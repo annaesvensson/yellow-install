@@ -1,6 +1,6 @@
 # Yellow web server configuration
 
-You can use one of the following configurations for your web server:
+You can use one of the following example configurations for your web server:
 
 <a id="apache"></a>`.htaccess` file for the Apache and LiteSpeed web server:
 
@@ -65,3 +65,7 @@ server {
     }
 }
 ```
+
+## How to configure a content management system
+
+You need a web server that forwards HTTP requests to Yellow. It's best to contact your web hosting provider and have them check the configuration of your web server. The web server has to do three things. First it has to forward HTTP requests for non existing files and folders to the `yellow.php`. Second it has to block direct access to the `content` folder with an error page. Third it has to block direct access to the `system` folder with an error page. 
